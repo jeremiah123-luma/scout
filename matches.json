@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-11-30T08:48:39+00:00",
+ "generated_at": "2026-11-30T09:48:29+00:00",
  "counts": {
-  "rows": 25924,
-  "dropped: inactive": 14312,
-  "dropped: not a 2027 term": 1084,
+  "rows": 25875,
+  "dropped: inactive": 14309,
+  "dropped: not a 2027 term": 1088,
   "dropped: no term listed, posted over 120 days ago": 80,
-  "dropped: older than 30 days": 5743,
-  "dropped: outside the US": 350,
-  "dropped: not a target role": 1860,
-  "dropped: graduate students only": 479,
-  "dropped: duplicate": 688,
-  "kept": 1328
+  "dropped: older than 30 days": 5611,
+  "dropped: outside the US": 335,
+  "dropped: not a target role": 1916,
+  "dropped: graduate students only": 502,
+  "dropped: duplicate": 698,
+  "kept": 1336
  },
- "total_matches": 1328,
- "open_total": 1247,
+ "total_matches": 1336,
+ "open_total": 1253,
  "matches": [
   {
    "id": "b06edbdc-b26a-48eb-9f2e-9e7a57956664",
@@ -68,6 +68,78 @@
    "eligibility_note": "not checked (board can't be read server-side)",
    "logo": "https://storage.googleapis.com/simplify-imgs/companies/527fc2d9-67a9-4418-a8fa-662bdb033151/logo.png",
    "logo_slug": "Microsoft"
+  },
+  {
+   "id": "AugsburgUniversity-MinneapolisMN:744000159257894",
+   "source": "boards",
+   "company": "Augsburg University",
+   "title": "Student: AI Fellowship",
+   "url": "https://jobs.smartrecruiters.com/AugsburgUniversity-MinneapolisMN/744000159257894",
+   "locations": [
+    "Minneapolis, MN"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1793658825,
+   "date_updated": 1793658825,
+   "active": true,
+   "discovered": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "program",
+   "early_career": "strong",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [
+    "ai"
+   ],
+   "key": "augsburg-university_student-ai-fellowship",
+   "sources": [
+    "boards"
+   ],
+   "urls": [
+    "https://jobs.smartrecruiters.com/AugsburgUniversity-MinneapolisMN/744000159257894"
+   ],
+   "latest_posted": 1793658825,
+   "breakdown": {
+    "role": 20,
+    "tier": 0,
+    "early_career": 45,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 0,
+    "keywords": 3
+   },
+   "score": 79,
+   "eligibility": "unknown",
+   "eligibility_note": "page says nothing about graduation year",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   },
+   "logo": "https://storage.googleapis.com/simplify-imgs/companies/5bfdda35-6458-40d6-a519-c3f134ae2545/logo.png",
+   "logo_slug": "Augsburg-University"
   },
   {
    "id": "6a9e2d4a27c94c3d5a1cb631",
@@ -324,7 +396,7 @@
     "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131",
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131"
    ],
-   "latest_posted": 1795596478,
+   "latest_posted": 1795600082,
    "breakdown": {
     "role": 30,
     "tier": 20,
@@ -569,8 +641,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
+   "date_posted": 1795686481,
+   "date_updated": 1795686481,
    "active": true,
    "tier": 1,
    "company_key": "nvidia",
@@ -591,7 +663,7 @@
    "urls": [
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 20,
@@ -663,7 +735,7 @@
     "https://go.vansh.nyc/1J0",
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531"
    ],
-   "latest_posted": 1795596478,
+   "latest_posted": 1795600081,
    "breakdown": {
     "role": 30,
     "tier": 20,
@@ -1239,12 +1311,14 @@
    "keyword_hits": [],
    "key": "nvidia_technical-marketing-engineering-intern-digital-biology-and-s-75ff14",
    "sources": [
-    "vanshb03"
+    "vanshb03",
+    "zapply"
    ],
    "urls": [
-    "https://go.vansh.nyc/1Gd"
+    "https://go.vansh.nyc/1Gd",
+    "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--Digital-Biology-and-Scientific-Computing---Summer-2027_JR2029793"
    ],
-   "latest_posted": 1795245024,
+   "latest_posted": 1795600082,
    "breakdown": {
     "role": 30,
     "tier": 20,
@@ -1299,15 +1373,13 @@
    "key": "nvidia_performance-engineering-intern-platform-performance-and-powe-4de56a",
    "sources": [
     "simplify",
-    "vanshb03",
-    "zapply"
+    "vanshb03"
    ],
    "urls": [
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541",
-    "https://go.vansh.nyc/1sd",
-    "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541"
+    "https://go.vansh.nyc/1sd"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1794351475,
    "breakdown": {
     "role": 30,
     "tier": 20,
@@ -1408,8 +1480,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1794041278,
-   "date_updated": 1794041278,
+   "date_posted": 1794044881,
+   "date_updated": 1794044881,
    "active": true,
    "tier": 1,
    "company_key": "meta",
@@ -1430,7 +1502,7 @@
    "urls": [
     "https://www.metacareers.com/jobs/1161973130109332"
    ],
-   "latest_posted": 1794041278,
+   "latest_posted": 1794044881,
    "breakdown": {
     "role": 30,
     "tier": 20,
@@ -1461,8 +1533,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1793954878,
-   "date_updated": 1793954878,
+   "date_posted": 1793958481,
+   "date_updated": 1793958481,
    "active": true,
    "tier": 1,
    "company_key": "amazon",
@@ -1483,7 +1555,7 @@
    "urls": [
     "https://www.amazon.jobs/jobs/10609992/apply"
    ],
-   "latest_posted": 1793954878,
+   "latest_posted": 1793958481,
    "breakdown": {
     "role": 30,
     "tier": 20,
@@ -1559,7 +1631,7 @@
     "https://apply.careers.microsoft.com/careers/job/1970393557037859",
     "https://go.vansh.nyc/19z"
    ],
-   "latest_posted": 1793782078,
+   "latest_posted": 1793785681,
    "breakdown": {
     "role": 30,
     "tier": 20,
@@ -1773,13 +1845,13 @@
    }
   },
   {
-   "id": "6a9e341e75edfa11b47108b8",
+   "id": "6ac7cb81fe8f33a85d4fd32d",
    "source": "jobright",
    "company": "IBM",
    "title": "Product Manager Intern 2027",
-   "url": "https://jobright.ai/jobs/info/6a9e341e75edfa11b47108b8",
+   "url": "https://jobright.ai/jobs/info/6ac7cb81fe8f33a85d4fd32d",
    "locations": [
-    "Lowell, MA"
+    "Lowell, Massachusetts"
    ],
    "terms": [
     "2027"
@@ -1810,8 +1882,8 @@
     "jobright"
    ],
    "urls": [
-    "https://jobright.ai/jobs/info/6a9e341e75edfa11b47108b8",
     "https://jobright.ai/jobs/info/6ac7cb81fe8f33a85d4fd32d",
+    "https://jobright.ai/jobs/info/6a9e341e75edfa11b47108b8",
     "https://jobright.ai/jobs/info/6aedf8ce5c81f621d310fe5c"
    ],
    "latest_posted": 1795867200,
@@ -2013,7 +2085,7 @@
     "https://go.vansh.nyc/1Im",
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178"
    ],
-   "latest_posted": 1795596478,
+   "latest_posted": 1795600081,
    "breakdown": {
     "role": 18,
     "tier": 20,
@@ -2126,7 +2198,7 @@
    "urls": [
     "https://careers.airbnb.com/positions/8360478?gh_jid=8360478"
    ],
-   "latest_posted": 1795078078,
+   "latest_posted": 1795081681,
    "breakdown": {
     "role": 30,
     "tier": 15,
@@ -2243,7 +2315,7 @@
     "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--AI---Automation-Engineering_R-41655",
     "https://cbrands.wd5.myworkdayjobs.com/en-US/cbi_external_careers/job/Rochester-New-York/Intern--AI---Automation-Engineering_R-41655"
    ],
-   "latest_posted": 1793868478,
+   "latest_posted": 1793872081,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -2435,8 +2507,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": "Other Internships",
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
+   "date_posted": 1795686482,
+   "date_updated": 1795686482,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -2452,12 +2524,13 @@
    "keyword_hits": [],
    "key": "eight-sleep_new-grad-engineering-internship",
    "sources": [
-    "zapply"
+    "zapply",
+    "boards"
    ],
    "urls": [
     "https://jobs.ashbyhq.com/eightsleep/3291df7a-cf2b-45f4-af52-34f00065255a"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686482,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -2632,7 +2705,8 @@
    "keyword_hits": [],
    "key": "opensesame_software-engineer-intern",
    "sources": [
-    "simplify"
+    "simplify",
+    "boards"
    ],
    "urls": [
     "https://boards.greenhouse.io/opensesame/jobs/8418272"
@@ -2755,8 +2829,8 @@
    "degrees": [],
    "sponsorship": "Offers Sponsorship",
    "category": "Software Engineering",
-   "date_posted": 1795510078,
-   "date_updated": 1795510078,
+   "date_posted": 1795513682,
+   "date_updated": 1795513682,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -2779,7 +2853,7 @@
     "https://caci.wd1.myworkdayjobs.com/External/job/Remote-Any-State/Software-Development-Intern---Summer-2027_335425",
     "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Ashburn-VA-US/Software-Development-Intern---Summer-2027_333051"
    ],
-   "latest_posted": 1795510078,
+   "latest_posted": 1795513682,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -2926,7 +3000,7 @@
     "https://go.vansh.nyc/1Hj",
     "https://saabusa.wd1.myworkdayjobs.com/en-US/saab_careers/job/East-Syracuse-NY-Collamer/Software-Engineering-Co-Op--Summer-2027-_R-03237-1"
    ],
-   "latest_posted": 1795510078,
+   "latest_posted": 1795513681,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -2984,7 +3058,7 @@
     "https://go.vansh.nyc/1Hk",
     "https://saabusa.wd1.myworkdayjobs.com/en-US/saab_careers/job/East-Syracuse-NY-Collamer/Software-Engineer-Co-Op--Summer-2027-_R-03264-1"
    ],
-   "latest_posted": 1795510078,
+   "latest_posted": 1795513681,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -3096,7 +3170,7 @@
    "urls": [
     "https://oscarhealth.com/careers/jobs?gh_jid=8407472"
    ],
-   "latest_posted": 1795510078,
+   "latest_posted": 1795513681,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -3181,8 +3255,8 @@
    "degrees": [],
    "sponsorship": "Offers Sponsorship",
    "category": "Software Engineering",
-   "date_posted": 1795423678,
-   "date_updated": 1795423678,
+   "date_posted": 1795427282,
+   "date_updated": 1795427282,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -3204,7 +3278,7 @@
    "urls": [
     "https://lucidmotors.com/careers/search/5290947007?gh_jid=5290947007"
    ],
-   "latest_posted": 1795423678,
+   "latest_posted": 1795427282,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -3274,20 +3348,20 @@
    "eligibility": "unknown",
    "eligibility_note": "page says nothing about graduation year",
    "posting_facts": {
-    "v": 1,
-    "gone": false,
-    "not_enrolled": false,
     "fulltime_job": false,
-    "returning_only": false,
-    "graduate_title": false,
-    "graduate_only": "",
-    "prior_internship": false,
     "fulltime_ranges": [],
-    "relative_grad": false,
-    "standing": "",
+    "gone": false,
     "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
     "underclass": false,
-    "upperclass": ""
+    "upperclass": "",
+    "v": 1
    }
   },
   {
@@ -3567,7 +3641,7 @@
     "https://lucidmotors.com/careers/search/5290919007?gh_jid=5290919007",
     "https://go.vansh.nyc/1DI"
    ],
-   "latest_posted": 1795250878,
+   "latest_posted": 1795254481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -4094,14 +4168,12 @@
    "key": "sharkninja_applied-ai-analytics-co-op",
    "sources": [
     "simplify",
-    "speedyapply",
-    "boards"
+    "speedyapply"
    ],
    "urls": [
-    "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725275006",
-    "https://boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725275006"
+    "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725275006"
    ],
-   "latest_posted": 1794127678,
+   "latest_posted": 1794131281,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -4234,7 +4306,7 @@
     "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312/apply",
     "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312"
    ],
-   "latest_posted": 1793954878,
+   "latest_posted": 1793958481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -4492,6 +4564,7 @@
    "key": "opensesame_product-intern",
    "sources": [
     "simplify",
+    "boards",
     "jobright"
    ],
    "urls": [
@@ -6350,6 +6423,7 @@
    ],
    "urls": [
     "https://jobright.ai/jobs/info/6a9b39242cdc5958f53eb7ee",
+    "https://jobright.ai/jobs/info/6a9b7eaa1388387060598382",
     "https://jobright.ai/jobs/info/6a9b7e9efe45b8490f60872b"
    ],
    "latest_posted": 1795953600,
@@ -6847,8 +6921,8 @@
    ],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795164478,
-   "date_updated": 1795164478,
+   "date_posted": 1795168081,
+   "date_updated": 1795168081,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -6864,12 +6938,13 @@
    "keyword_hits": [],
    "key": "kira_software-engineering-intern-winter-27",
    "sources": [
-    "speedyapply"
+    "speedyapply",
+    "boards"
    ],
    "urls": [
     "https://jobs.ashbyhq.com/kira/9d275e39-e62b-4ee6-9625-97a3ca6b88fe"
    ],
-   "latest_posted": 1795164478,
+   "latest_posted": 1795168081,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -6997,7 +7072,7 @@
     "https://go.vansh.nyc/1DU",
     "https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007"
    ],
-   "latest_posted": 1795250878,
+   "latest_posted": 1795254481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -7058,7 +7133,7 @@
     "https://go.vansh.nyc/1F2",
     "https://gorbel.wd501.myworkdayjobs.com/en-US/gorbelcareers/job/USA-New-York-Victor/Front-End-Web-Developer-Co-Op_REQ-2026-2375-1"
    ],
-   "latest_posted": 1795250878,
+   "latest_posted": 1795254481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -7131,7 +7206,7 @@
     "https://go.vansh.nyc/1DK",
     "https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007"
    ],
-   "latest_posted": 1795423678,
+   "latest_posted": 1795427282,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -7191,7 +7266,7 @@
     "https://go.vansh.nyc/1Dv",
     "https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007"
    ],
-   "latest_posted": 1795250878,
+   "latest_posted": 1795254481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -7350,8 +7425,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795078078,
-   "date_updated": 1795078078,
+   "date_posted": 1795081681,
+   "date_updated": 1795081681,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -7372,7 +7447,7 @@
    "urls": [
     "https://sallie-mae.wd5.myworkdayjobs.com/en-US/careers/job/Newark-DE/Software-Engineering-Intern_R26_000688"
    ],
-   "latest_posted": 1795078078,
+   "latest_posted": 1795081681,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -7444,7 +7519,7 @@
     "https://go.vansh.nyc/1Dw",
     "https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007"
    ],
-   "latest_posted": 1795250878,
+   "latest_posted": 1795254481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -7475,8 +7550,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1794991678,
-   "date_updated": 1794991678,
+   "date_posted": 1794995281,
+   "date_updated": 1794995281,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -7497,7 +7572,7 @@
    "urls": [
     "https://careers-sri.icims.com/jobs/6540/drexel-university-co-op%3a-software-engineering/job"
    ],
-   "latest_posted": 1794991678,
+   "latest_posted": 1794995281,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -7602,8 +7677,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1794905278,
-   "date_updated": 1794905278,
+   "date_posted": 1794908881,
+   "date_updated": 1794908881,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -7624,7 +7699,7 @@
    "urls": [
     "https://careers-sri.icims.com/jobs/6541/drexel-university-co-op%3a-software-engineering-full-stack-development/job"
    ],
-   "latest_posted": 1794905278,
+   "latest_posted": 1794908881,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -7671,8 +7746,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1794905278,
-   "date_updated": 1794905278,
+   "date_posted": 1794908881,
+   "date_updated": 1794908881,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -7693,7 +7768,7 @@
    "urls": [
     "https://careers-sri.icims.com/jobs/6542/drexel-university-co-op%3a-embedded-software-engineering/job"
    ],
-   "latest_posted": 1794905278,
+   "latest_posted": 1794908881,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -7997,22 +8072,36 @@
    "logo_slug": "SRI-International"
   },
   {
-   "id": "Pyrotek3:744000161567609",
+   "id": "eightsleep:aeff9ae3-ce36-49ba-916d-d8f07c75997f",
    "source": "boards",
-   "company": "Pyrotek",
-   "title": "Engineering Intern - Summer 2027",
-   "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000161567609",
+   "company": "Eight Sleep",
+   "title": "Field Service Engineer (Contract or Intern)",
+   "url": "https://jobs.ashbyhq.com/eightsleep/aeff9ae3-ce36-49ba-916d-d8f07c75997f",
    "locations": [
-    "Sanborn, NY"
+    "New York City",
+    "Charlotte",
+    "Denver",
+    "San Francisco",
+    "Los Angeles",
+    "Tampa",
+    "Seattle",
+    "Washington, DC",
+    "Phoenix",
+    "Austin",
+    "Boston Area",
+    "Dallas",
+    "Atlanta",
+    "Chicago",
+    "Miami"
    ],
    "terms": [
-    "Summer 2027"
+    "Summer 2027 (year not stated)"
    ],
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1794599794,
-   "date_updated": 1794599794,
+   "date_posted": 1794729357,
+   "date_updated": 1794729357,
    "active": true,
    "discovered": true,
    "tier": 3,
@@ -8027,14 +8116,14 @@
    "citizenship_blocked": false,
    "degree_class": "unknown",
    "keyword_hits": [],
-   "key": "pyrotek_engineering-intern-summer-2027",
+   "key": "eight-sleep_field-service-engineer-contract-or-intern",
    "sources": [
     "boards"
    ],
    "urls": [
-    "https://jobs.smartrecruiters.com/Pyrotek3/744000161567609"
+    "https://jobs.ashbyhq.com/eightsleep/aeff9ae3-ce36-49ba-916d-d8f07c75997f"
    ],
-   "latest_posted": 1794599794,
+   "latest_posted": 1794729357,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -8063,8 +8152,8 @@
     "upperclass": "",
     "v": 1
    },
-   "logo": "https://storage.googleapis.com/simplify-imgs/companies/ec74c4ec-5845-402e-8924-378be071416a/logo.png",
-   "logo_slug": "Pyrotek"
+   "logo": "https://storage.googleapis.com/simplify-imgs/companies/bbf42057-0757-40d6-b6af-8be8ccd5e19d/logo.png",
+   "logo_slug": "Eight-Sleep"
   },
   {
    "id": "744000161209600-assoc-ai-engineering-cloud-security-automation-intern",
@@ -8081,8 +8170,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1794559678,
-   "date_updated": 1794559678,
+   "date_posted": 1794563281,
+   "date_updated": 1794563281,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -8102,12 +8191,14 @@
    ],
    "key": "servicenow_assoc-ai-engineering-cloud-security-automation-intern",
    "sources": [
-    "speedyapply"
+    "speedyapply",
+    "boards"
    ],
    "urls": [
-    "https://jobs.smartrecruiters.com/ServiceNow/744000161209600-assoc-ai-engineering-cloud-security-automation-intern?oga=true"
+    "https://jobs.smartrecruiters.com/ServiceNow/744000161209600-assoc-ai-engineering-cloud-security-automation-intern?oga=true",
+    "https://jobs.smartrecruiters.com/ServiceNow/744000161209600"
    ],
-   "latest_posted": 1794559678,
+   "latest_posted": 1794563281,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -8723,7 +8814,7 @@
     "https://go.vansh.nyc/1qO",
     "https://app.dover.io/apply/job/3eade93e-3f1c-403f-a3a0-1040814af77e"
    ],
-   "latest_posted": 1795078078,
+   "latest_posted": 1795081681,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -8899,6 +8990,78 @@
    "score": 50,
    "eligibility": "unknown",
    "eligibility_note": "not checked (board can't be read server-side)"
+  },
+  {
+   "id": "tonicai:e632d472-fbd2-475a-9878-536c0eacb5e9",
+   "source": "boards",
+   "company": "Tonic",
+   "title": "Forward Deployed Engineer, Data De-Identification (Co-op)",
+   "url": "https://jobs.ashbyhq.com/tonicai/e632d472-fbd2-475a-9878-536c0eacb5e9",
+   "locations": [
+    "Remote"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [
+    "Bachelor's"
+   ],
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1794246260,
+   "date_updated": 1794246260,
+   "active": true,
+   "discovered": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "priority",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "bachelors",
+   "keyword_hits": [],
+   "key": "tonic_forward-deployed-engineer-data-de-identification-co-op",
+   "sources": [
+    "boards"
+   ],
+   "urls": [
+    "https://jobs.ashbyhq.com/tonicai/e632d472-fbd2-475a-9878-536c0eacb5e9"
+   ],
+   "latest_posted": 1794246260,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 15,
+    "freshness": 0,
+    "keywords": 0
+   },
+   "score": 50,
+   "eligibility": "unknown",
+   "eligibility_note": "page says nothing about graduation year",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   },
+   "logo": "https://storage.googleapis.com/simplify-imgs/companies/d06162d7-0221-41df-93ae-679b73676a11/logo.png",
+   "logo_slug": "Tonic"
   },
   {
    "id": "fc4f1ed1-70db-4802-943c-a9bb80317c2a",
@@ -9129,6 +9292,76 @@
    "eligibility_note": "not checked (board can't be read server-side)",
    "logo": "https://storage.googleapis.com/simplify-imgs/companies/1f07831c-e2c3-4fbf-ad25-a84cde35bfcd/logo.png",
    "logo_slug": "TTM-Technologies"
+  },
+  {
+   "id": "AECOM2:744000159925579",
+   "source": "boards",
+   "company": "AECOM",
+   "title": "Water/Wastewater Engineering Intern",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000159925579",
+   "locations": [
+    "Buffalo, NY"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1793896560,
+   "date_updated": 1793896560,
+   "active": true,
+   "discovered": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "priority",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "aecom_water-wastewater-engineering-intern",
+   "sources": [
+    "boards"
+   ],
+   "urls": [
+    "https://jobs.smartrecruiters.com/AECOM2/744000159925579"
+   ],
+   "latest_posted": 1793896560,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 15,
+    "freshness": 0,
+    "keywords": 0
+   },
+   "score": 50,
+   "eligibility": "unknown",
+   "eligibility_note": "page says nothing about graduation year",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   },
+   "logo": "https://storage.googleapis.com/simplify-imgs/companies/06be201d-a0aa-4b4c-9c51-01d3fb8dfd7f/logo.png",
+   "logo_slug": "AECOM"
   },
   {
    "id": "9fc41200-cd32-49b8-bdcc-6a916526365e",
@@ -9395,7 +9628,7 @@
     "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Full-Stack-Engineer_R-41600",
     "https://cbrands.wd5.myworkdayjobs.com/en-US/cbi_external_careers/job/Rochester-New-York/Intern--Full-Stack-Engineer_R-41600"
    ],
-   "latest_posted": 1793695678,
+   "latest_posted": 1793699281,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -9446,10 +9679,12 @@
    ],
    "key": "clera_product-engineer-intern-mobile",
    "sources": [
-    "vanshb03"
+    "vanshb03",
+    "boards"
    ],
    "urls": [
-    "https://go.vansh.nyc/1Lw"
+    "https://go.vansh.nyc/1Lw",
+    "https://jobs.ashbyhq.com/clera/dc18d62b-baf7-4cc1-8bda-7f8985fe10de"
    ],
    "latest_posted": 1795701754,
    "breakdown": {
@@ -9468,6 +9703,77 @@
    "logo_slug": "Clera"
   },
   {
+   "id": "Intern-AI-Engineering_JR17511",
+   "source": "zapply",
+   "company": "Generac",
+   "title": "Intern AI Engineering",
+   "url": "https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Intern-AI-Engineering_JR17511",
+   "locations": [
+    "Waukesha, WI - USA"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Offers Sponsorship",
+   "category": "Data Science & AI",
+   "date_posted": 1795686482,
+   "date_updated": 1795686482,
+   "active": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [
+    "ai"
+   ],
+   "key": "generac_intern-ai-engineering",
+   "sources": [
+    "zapply"
+   ],
+   "urls": [
+    "https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Intern-AI-Engineering_JR17511"
+   ],
+   "latest_posted": 1795686482,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 3
+   },
+   "score": 49,
+   "eligibility": "unknown",
+   "eligibility_note": "page says nothing about graduation year",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   },
+   "logo": "https://storage.googleapis.com/simplify-imgs/companies/122e084c-d2d3-40a0-b5a7-07abcfc0741c/logo.png",
+   "logo_slug": "Generac"
+  },
+  {
    "id": "2268adcb-a0f6-4e12-a206-8f99e048486d",
    "source": "speedyapply",
    "company": "Apex Technology",
@@ -9482,8 +9788,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
+   "date_posted": 1795686481,
+   "date_updated": 1795686481,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -9506,7 +9812,7 @@
    "urls": [
     "https://jobs.ashbyhq.com/apex-technology-inc/2268adcb-a0f6-4e12-a206-8f99e048486d"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -9551,8 +9857,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
+   "date_posted": 1795686481,
+   "date_updated": 1795686481,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -9575,7 +9881,7 @@
    "urls": [
     "https://sambanova.ai/sambanova-available-positions?gh_jid=6271352004"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -9606,8 +9912,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
+   "date_posted": 1795686481,
+   "date_updated": 1795686481,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -9630,7 +9936,7 @@
    "urls": [
     "https://hmi-harvard.icims.com/jobs/41029/ai-engineering-intern/job"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -9679,8 +9985,8 @@
    ],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
+   "date_posted": 1795686481,
+   "date_updated": 1795686481,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -9703,7 +10009,7 @@
    "urls": [
     "https://sambanova.ai/sambanova-available-positions?gh_jid=6271183004"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -9718,77 +10024,6 @@
    "eligibility_note": "not checked (board can't be read server-side)",
    "logo": "https://storage.googleapis.com/simplify-imgs/companies/2fe03cd6-baef-40ab-b7d8-cc3243821a07/logo.png",
    "logo_slug": "SambaNova-Systems"
-  },
-  {
-   "id": "Intern-AI-Engineering_JR17511",
-   "source": "zapply",
-   "company": "Generac",
-   "title": "Intern AI Engineering",
-   "url": "https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Intern-AI-Engineering_JR17511",
-   "locations": [
-    "Waukesha, WI - USA"
-   ],
-   "terms": [
-    "Summer 2027 (year not stated)"
-   ],
-   "degrees": [],
-   "sponsorship": "Offers Sponsorship",
-   "category": "Data Science & AI",
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
-   "active": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [
-    "ai"
-   ],
-   "key": "generac_intern-ai-engineering",
-   "sources": [
-    "zapply"
-   ],
-   "urls": [
-    "https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Intern-AI-Engineering_JR17511"
-   ],
-   "latest_posted": 1795682878,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 3
-   },
-   "score": 49,
-   "eligibility": "unknown",
-   "eligibility_note": "page says nothing about graduation year",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": false,
-    "upperclass": "",
-    "v": 1
-   },
-   "logo": "https://storage.googleapis.com/simplify-imgs/companies/122e084c-d2d3-40a0-b5a7-07abcfc0741c/logo.png",
-   "logo_slug": "Generac"
   },
   {
    "id": "7c27984d-5220-49f0-b8a5-c043633e7315",
@@ -9967,8 +10202,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795596478,
-   "date_updated": 1795596478,
+   "date_posted": 1795600081,
+   "date_updated": 1795600081,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -9991,7 +10226,7 @@
    "urls": [
     "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023"
    ],
-   "latest_posted": 1795596478,
+   "latest_posted": 1795600081,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -10243,13 +10478,12 @@
    "key": "xona-space-systems_software-engineer-intern-engineering-productivity",
    "sources": [
     "simplify",
-    "speedyapply",
-    "boards"
+    "speedyapply"
    ],
    "urls": [
     "https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -10491,7 +10725,7 @@
     "https://ameren.wd1.myworkdayjobs.com/en-US/collegiate/job/St-Louis-MO/Intern--Robotics--AI--OT--Software-development-_033945",
     "https://ameren.wd1.myworkdayjobs.com/en-US/external/job/St-Louis-MO/Intern--Robotics--AI--OT--Software-development-_033945-1"
    ],
-   "latest_posted": 1795596478,
+   "latest_posted": 1795600081,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -10549,7 +10783,7 @@
     "https://go.vansh.nyc/1Ir",
     "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Software-Verification-Engineer--AV-AI-Platform_JR-202621697"
    ],
-   "latest_posted": 1795596478,
+   "latest_posted": 1795600081,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -10564,77 +10798,6 @@
    "eligibility_note": "not checked (board can't be read server-side)",
    "logo": "https://storage.googleapis.com/simplify-imgs/companies/a67c47ca-628f-436d-aa0a-b4192c7feba7/logo.png",
    "logo_slug": "General-Motors"
-  },
-  {
-   "id": "Product-Engineering-Intern_8815",
-   "source": "zapply",
-   "company": "AeroVironment",
-   "title": "Product Engineering Intern",
-   "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Product-Engineering-Intern_8815",
-   "locations": [
-    "Simi Valley, CA"
-   ],
-   "terms": [
-    "Summer 2027 (year not stated)"
-   ],
-   "degrees": [],
-   "sponsorship": "Other",
-   "category": "Hardware & Engineering",
-   "date_posted": 1795510078,
-   "date_updated": 1795510078,
-   "active": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [
-    "product"
-   ],
-   "key": "aerovironment_product-engineering-intern",
-   "sources": [
-    "zapply"
-   ],
-   "urls": [
-    "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Product-Engineering-Intern_8815"
-   ],
-   "latest_posted": 1795510078,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 3
-   },
-   "score": 49,
-   "eligibility": "unknown",
-   "eligibility_note": "page says nothing about graduation year",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": false,
-    "upperclass": "",
-    "v": 1
-   },
-   "logo": "https://storage.googleapis.com/simplify-imgs/companies/771abd15-12a6-4529-b935-8233bcc65322/logo.jpg",
-   "logo_slug": "AeroVironment"
   },
   {
    "id": "876d0a8b-980a-44af-901c-1c8b5c80cef0",
@@ -10678,7 +10841,7 @@
     "https://go.vansh.nyc/1I5",
     "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210"
    ],
-   "latest_posted": 1795510078,
+   "latest_posted": 1795513681,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -11053,8 +11216,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": "Data Science & AI",
-   "date_posted": 1795423678,
-   "date_updated": 1795423678,
+   "date_posted": 1795427282,
+   "date_updated": 1795427282,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -11077,7 +11240,7 @@
    "urls": [
     "https://careers.mitre.org/us/en/job/R117620/AI-Engineering-Intern"
    ],
-   "latest_posted": 1795423678,
+   "latest_posted": 1795427282,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -11106,8 +11269,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": "Data Science & AI",
-   "date_posted": 1795423678,
-   "date_updated": 1795423678,
+   "date_posted": 1795427282,
+   "date_updated": 1795427282,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -11130,7 +11293,7 @@
    "urls": [
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-North-Carolina-Morrisville/XMLNAME-2027-AI-ML-Engineering-Intern---Morrisville-NC_R10261585-1"
    ],
-   "latest_posted": 1795423678,
+   "latest_posted": 1795427282,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -11163,6 +11326,77 @@
    "logo_slug": "Northrop-Grumman"
   },
   {
+   "id": "Product-Engineering-Intern_8815",
+   "source": "zapply",
+   "company": "AeroVironment",
+   "title": "Product Engineering Intern",
+   "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Product-Engineering-Intern_8815",
+   "locations": [
+    "Simi Valley, CA"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": "Hardware & Engineering",
+   "date_posted": 1795427282,
+   "date_updated": 1795427282,
+   "active": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [
+    "product"
+   ],
+   "key": "aerovironment_product-engineering-intern",
+   "sources": [
+    "zapply"
+   ],
+   "urls": [
+    "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Product-Engineering-Intern_8815"
+   ],
+   "latest_posted": 1795427282,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 3
+   },
+   "score": 49,
+   "eligibility": "unknown",
+   "eligibility_note": "page says nothing about graduation year",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   },
+   "logo": "https://storage.googleapis.com/simplify-imgs/companies/771abd15-12a6-4529-b935-8233bcc65322/logo.jpg",
+   "logo_slug": "AeroVironment"
+  },
+  {
    "id": "Product-Development-Engineering-Intern_2642439-1",
    "source": "zapply",
    "company": "KLA",
@@ -11177,8 +11411,8 @@
    "degrees": [],
    "sponsorship": "Offers Sponsorship",
    "category": "Hardware & Engineering",
-   "date_posted": 1795423678,
-   "date_updated": 1795423678,
+   "date_posted": 1795427282,
+   "date_updated": 1795427282,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -11201,7 +11435,7 @@
    "urls": [
     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-Intern_2642439-1"
    ],
-   "latest_posted": 1795423678,
+   "latest_posted": 1795427282,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -12964,7 +13198,7 @@
    "urls": [
     "https://www.asm.com/open-vacancies?gh_jid=5029228101"
    ],
-   "latest_posted": 1794041278,
+   "latest_posted": 1794044881,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -13425,8 +13659,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": "Other Internships",
-   "date_posted": 1795855678,
-   "date_updated": 1795855678,
+   "date_posted": 1795859282,
+   "date_updated": 1795859282,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -13447,7 +13681,7 @@
    "urls": [
     "https://zapply.jobs/jobs"
    ],
-   "latest_posted": 1795855678,
+   "latest_posted": 1795859282,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -13742,61 +13976,6 @@
    "logo_slug": "Shure"
   },
   {
-   "id": "jobs",
-   "source": "speedyapply",
-   "company": "IXL Learning",
-   "title": "Software Engineer - Intern",
-   "url": "https://www.ixl.com/company/jobs?gh_jid=8963039002",
-   "locations": [
-    "San Mateo, CA"
-   ],
-   "terms": [
-    "Summer 2027 (year not stated)"
-   ],
-   "degrees": [
-    "Bachelor's"
-   ],
-   "sponsorship": "Other",
-   "category": null,
-   "date_posted": 1795769278,
-   "date_updated": 1795769278,
-   "active": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "bachelors",
-   "keyword_hits": [],
-   "key": "ixl-learning_software-engineer-intern",
-   "sources": [
-    "speedyapply"
-   ],
-   "urls": [
-    "https://www.ixl.com/company/jobs?gh_jid=8963039002"
-   ],
-   "latest_posted": 1795769278,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
-   },
-   "score": 46,
-   "eligibility": "unknown",
-   "eligibility_note": "not checked (board can't be read server-side)",
-   "logo": "https://storage.googleapis.com/simplify-imgs/companies/da6202df-e0c0-4847-a9dd-429f8e37a263/logo.png",
-   "logo_slug": "IXL-Learning"
-  },
-  {
    "id": "2027-Industrial-Engineering-Summer-Intern-Los-Angeles-CA-Fremont-CA",
    "source": "zapply",
    "company": "UPS",
@@ -13811,8 +13990,8 @@
    "degrees": [],
    "sponsorship": "Offers Sponsorship",
    "category": "Other Internships",
-   "date_posted": 1795769278,
-   "date_updated": 1795769278,
+   "date_posted": 1795772882,
+   "date_updated": 1795772882,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -13833,7 +14012,7 @@
    "urls": [
     "https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26030706EXTERNALENGLOBAL/2027-Industrial-Engineering-Summer-Intern-Los-Angeles-CA-Fremont-CA"
    ],
-   "latest_posted": 1795769278,
+   "latest_posted": 1795772882,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -13862,8 +14041,8 @@
    "degrees": [],
    "sponsorship": "Offers Sponsorship",
    "category": "Other Internships",
-   "date_posted": 1795769278,
-   "date_updated": 1795769278,
+   "date_posted": 1795772882,
+   "date_updated": 1795772882,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -13884,7 +14063,7 @@
    "urls": [
     "https://lucidmotors.com/careers/search/5306844007?gh_jid=5306844007"
    ],
-   "latest_posted": 1795769278,
+   "latest_posted": 1795772882,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -13901,6 +14080,216 @@
    "logo_slug": "Lucid-Motors"
   },
   {
+   "id": "jobs",
+   "source": "speedyapply",
+   "company": "IXL Learning",
+   "title": "Software Engineer - Intern",
+   "url": "https://www.ixl.com/company/jobs?gh_jid=8963039002",
+   "locations": [
+    "San Mateo, CA"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [
+    "Bachelor's"
+   ],
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1795772881,
+   "date_updated": 1795772881,
+   "active": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "bachelors",
+   "keyword_hits": [],
+   "key": "ixl-learning_software-engineer-intern",
+   "sources": [
+    "speedyapply"
+   ],
+   "urls": [
+    "https://www.ixl.com/company/jobs?gh_jid=8963039002"
+   ],
+   "latest_posted": 1795772881,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 0
+   },
+   "score": 46,
+   "eligibility": "unknown",
+   "eligibility_note": "not checked (board can't be read server-side)",
+   "logo": "https://storage.googleapis.com/simplify-imgs/companies/da6202df-e0c0-4847-a9dd-429f8e37a263/logo.png",
+   "logo_slug": "IXL-Learning"
+  },
+  {
+   "id": "1444773000",
+   "source": "zapply",
+   "company": "AMETEK",
+   "title": "Montvale Engineering Intern Coining Montvale NJ 07645",
+   "url": "https://jobs.ametek.com/job/Montvale-Engineering-Intern-Coining-Montvale-NJ-07645/1444773000/",
+   "locations": [
+    "Montvale, US"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": "Hardware & Engineering",
+   "date_posted": 1795686482,
+   "date_updated": 1795686482,
+   "active": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "ametek_montvale-engineering-intern-coining-montvale-nj-07645",
+   "sources": [
+    "zapply"
+   ],
+   "urls": [
+    "https://jobs.ametek.com/job/Montvale-Engineering-Intern-Coining-Montvale-NJ-07645/1444773000"
+   ],
+   "latest_posted": 1795686482,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 0
+   },
+   "score": 46,
+   "eligibility": "unknown",
+   "eligibility_note": "not checked (board can't be read server-side)"
+  },
+  {
+   "id": "am9icG9zdDrnrtsfLHPI0s2AXbtv-ZpN",
+   "source": "zapply",
+   "company": "Firestorm",
+   "title": "Field Engineering Intern",
+   "url": "https://jobs.gem.com/firestorm/am9icG9zdDrnrtsfLHPI0s2AXbtv-ZpN",
+   "locations": [
+    "San Diego, United States"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": "Hardware & Engineering",
+   "date_posted": 1795686482,
+   "date_updated": 1795686482,
+   "active": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "firestorm_field-engineering-intern",
+   "sources": [
+    "zapply"
+   ],
+   "urls": [
+    "https://jobs.gem.com/firestorm/am9icG9zdDrnrtsfLHPI0s2AXbtv-ZpN"
+   ],
+   "latest_posted": 1795686482,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 0
+   },
+   "score": 46,
+   "eligibility": "unknown",
+   "eligibility_note": "not checked (board can't be read server-side)"
+  },
+  {
+   "id": "application",
+   "source": "zapply",
+   "company": "Shield AI",
+   "title": "2027 Summer Intern - X-BAT Engineering Avionics - 5923",
+   "url": "https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application",
+   "locations": [
+    "Dallas, TX, US"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "sponsorship": "Offers Sponsorship",
+   "category": "Other Internships",
+   "date_posted": 1795686482,
+   "date_updated": 1795686482,
+   "active": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "shield-ai_2027-summer-intern-x-bat-engineering-avionics-5923",
+   "sources": [
+    "zapply"
+   ],
+   "urls": [
+    "https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286"
+   ],
+   "latest_posted": 1795686482,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 0
+   },
+   "score": 46,
+   "eligibility": "unknown",
+   "eligibility_note": "page could not be read",
+   "logo": "https://storage.googleapis.com/simplify-imgs/companies/921598e8-5f51-4fd9-b52d-5e5b075e8486/logo.png",
+   "logo_slug": "Shield-AI"
+  },
+  {
    "id": "Software---Controls-Engineering-Intern---Summer_30222979",
    "source": "speedyapply",
    "company": "Carrier",
@@ -13915,8 +14304,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
+   "date_posted": 1795686481,
+   "date_updated": 1795686481,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -13939,7 +14328,7 @@
     "https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAN05-CCS-Charlotte-5900-Northwoods-Business-Parkway-Charlotte-NC-28269-USA/Software---Controls-Engineering-Intern---Summer_30222979",
     "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAN05-CCS-Charlotte-5900-Northwoods-Business-Parkway-Charlotte-NC-28269-USA/Software---Controls-Engineering-Intern---Summer_30222979"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -13984,8 +14373,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
+   "date_posted": 1795686481,
+   "date_updated": 1795686481,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -14041,8 +14430,8 @@
    ],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
+   "date_posted": 1795686481,
+   "date_updated": 1795686481,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -14063,7 +14452,7 @@
    "urls": [
     "https://sambanova.ai/sambanova-available-positions?gh_jid=6271395004"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -14078,248 +14467,6 @@
    "eligibility_note": "not checked (board can't be read server-side)",
    "logo": "https://storage.googleapis.com/simplify-imgs/companies/2fe03cd6-baef-40ab-b7d8-cc3243821a07/logo.png",
    "logo_slug": "SambaNova-Systems"
-  },
-  {
-   "id": "Data-Analytics-Developer-Intern_R-71041",
-   "source": "zapply",
-   "company": "Crowe",
-   "title": "Data Analytics Developer Intern",
-   "url": "https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041",
-   "locations": [
-    "Chicago IL USA"
-   ],
-   "terms": [
-    "Summer 2027 (year not stated)"
-   ],
-   "degrees": [],
-   "sponsorship": "Other",
-   "category": "Data Science & AI",
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
-   "active": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [],
-   "key": "crowe_data-analytics-developer-intern",
-   "sources": [
-    "zapply"
-   ],
-   "urls": [
-    "https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041"
-   ],
-   "latest_posted": 1795682878,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
-   },
-   "score": 46,
-   "eligibility": "unknown",
-   "eligibility_note": "page says nothing about graduation year",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": false,
-    "upperclass": "",
-    "v": 1
-   },
-   "logo": "https://storage.googleapis.com/simplify-imgs/companies/94aea6c6-364c-4204-a724-8bada66745a9/logo.png",
-   "logo_slug": "Crowe"
-  },
-  {
-   "id": "Engineering-Internship_Req-040859",
-   "source": "zapply",
-   "company": "Conagra Brands",
-   "title": "Engineering Internship",
-   "url": "https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Russellville-Arkansas/Engineering-Internship_Req-040859",
-   "locations": [
-    "Russellville, Arkansas"
-   ],
-   "terms": [
-    "Summer 2027 (year not stated)"
-   ],
-   "degrees": [],
-   "sponsorship": "Offers Sponsorship",
-   "category": "Hardware & Engineering",
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
-   "active": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [],
-   "key": "conagra-brands_engineering-internship",
-   "sources": [
-    "zapply"
-   ],
-   "urls": [
-    "https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Russellville-Arkansas/Engineering-Internship_Req-040859"
-   ],
-   "latest_posted": 1795682878,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
-   },
-   "score": 46,
-   "eligibility": "unknown",
-   "eligibility_note": "page says nothing about graduation year",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": false,
-    "upperclass": "",
-    "v": 1
-   },
-   "logo": "https://storage.googleapis.com/simplify-imgs/companies/5baca09c-e0ec-4cec-bdb9-e674bfc41fc9/logo.png",
-   "logo_slug": "Conagra-Brands"
-  },
-  {
-   "id": "am9icG9zdDrnrtsfLHPI0s2AXbtv-ZpN",
-   "source": "zapply",
-   "company": "Firestorm",
-   "title": "Field Engineering Intern",
-   "url": "https://jobs.gem.com/firestorm/am9icG9zdDrnrtsfLHPI0s2AXbtv-ZpN",
-   "locations": [
-    "San Diego, United States"
-   ],
-   "terms": [
-    "Summer 2027 (year not stated)"
-   ],
-   "degrees": [],
-   "sponsorship": "Other",
-   "category": "Hardware & Engineering",
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
-   "active": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [],
-   "key": "firestorm_field-engineering-intern",
-   "sources": [
-    "zapply"
-   ],
-   "urls": [
-    "https://jobs.gem.com/firestorm/am9icG9zdDrnrtsfLHPI0s2AXbtv-ZpN"
-   ],
-   "latest_posted": 1795682878,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
-   },
-   "score": 46,
-   "eligibility": "unknown",
-   "eligibility_note": "not checked (board can't be read server-side)"
-  },
-  {
-   "id": "application",
-   "source": "zapply",
-   "company": "Shield AI",
-   "title": "2027 Summer Intern - X-BAT Engineering Avionics - 5923",
-   "url": "https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application",
-   "locations": [
-    "Dallas, TX, US"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "sponsorship": "Offers Sponsorship",
-   "category": "Other Internships",
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
-   "active": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [],
-   "key": "shield-ai_2027-summer-intern-x-bat-engineering-avionics-5923",
-   "sources": [
-    "zapply"
-   ],
-   "urls": [
-    "https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286"
-   ],
-   "latest_posted": 1795682878,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
-   },
-   "score": 46,
-   "eligibility": "unknown",
-   "eligibility_note": "page could not be read",
-   "logo": "https://storage.googleapis.com/simplify-imgs/companies/921598e8-5f51-4fd9-b52d-5e5b075e8486/logo.png",
-   "logo_slug": "Shield-AI"
   },
   {
    "id": "40e74694-24cb-4f4a-b37f-9100f7bdc90d",
@@ -14367,7 +14514,7 @@
     "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00357859",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00357859"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -14531,7 +14678,7 @@
     "https://go.vansh.nyc/1K0",
     "https://apply.workable.com/digital-control/j/AB9A181560"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -15539,7 +15686,7 @@
     "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382100",
     "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382091"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686482,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -15629,6 +15776,282 @@
    "logo_slug": "Prologis"
   },
   {
+   "id": "XMLNAME-2027-Software-Engineering-Intern---Colorado-Springs-CO_R10261918",
+   "source": "zapply",
+   "company": "Northrop Grumman",
+   "title": "2027 Software Engineering Intern - Colorado Springs CO",
+   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Colorado-Springs/XMLNAME-2027-Software-Engineering-Intern---Colorado-Springs-CO_R10261918",
+   "locations": [
+    "United States-Colorado-Colorado..."
+   ],
+   "terms": [
+    "2027"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": "Software Engineering",
+   "date_posted": 1795600082,
+   "date_updated": 1795600082,
+   "active": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "northrop-grumman_2027-software-engineering-intern-colorado-springs-co",
+   "sources": [
+    "zapply"
+   ],
+   "urls": [
+    "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Colorado-Springs/XMLNAME-2027-Software-Engineering-Intern---Colorado-Springs-CO_R10261918"
+   ],
+   "latest_posted": 1795600082,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 0
+   },
+   "score": 46,
+   "eligibility": "unknown",
+   "eligibility_note": "page says nothing about graduation year",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   },
+   "logo": "https://storage.googleapis.com/simplify-imgs/companies/238c95d8-0d6e-4717-b28c-078b16d675d7/logo.png",
+   "logo_slug": "Northrop-Grumman"
+  },
+  {
+   "id": "Data-Analytics-Developer-Intern_R-71041",
+   "source": "zapply",
+   "company": "Crowe",
+   "title": "Data Analytics Developer Intern",
+   "url": "https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041",
+   "locations": [
+    "Chicago IL USA"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": "Data Science & AI",
+   "date_posted": 1795600082,
+   "date_updated": 1795600082,
+   "active": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "crowe_data-analytics-developer-intern",
+   "sources": [
+    "zapply"
+   ],
+   "urls": [
+    "https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041"
+   ],
+   "latest_posted": 1795600082,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 0
+   },
+   "score": 46,
+   "eligibility": "unknown",
+   "eligibility_note": "page says nothing about graduation year",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   },
+   "logo": "https://storage.googleapis.com/simplify-imgs/companies/94aea6c6-364c-4204-a724-8bada66745a9/logo.png",
+   "logo_slug": "Crowe"
+  },
+  {
+   "id": "Engineering-Internship_Req-040859",
+   "source": "zapply",
+   "company": "Conagra Brands",
+   "title": "Engineering Internship",
+   "url": "https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Russellville-Arkansas/Engineering-Internship_Req-040859",
+   "locations": [
+    "Russellville, Arkansas"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Offers Sponsorship",
+   "category": "Hardware & Engineering",
+   "date_posted": 1795600082,
+   "date_updated": 1795600082,
+   "active": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "conagra-brands_engineering-internship",
+   "sources": [
+    "zapply"
+   ],
+   "urls": [
+    "https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Russellville-Arkansas/Engineering-Internship_Req-040859"
+   ],
+   "latest_posted": 1795600082,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 0
+   },
+   "score": 46,
+   "eligibility": "unknown",
+   "eligibility_note": "page says nothing about graduation year",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   },
+   "logo": "https://storage.googleapis.com/simplify-imgs/companies/5baca09c-e0ec-4cec-bdb9-e674bfc41fc9/logo.png",
+   "logo_slug": "Conagra-Brands"
+  },
+  {
+   "id": "XMLNAME-2027-Industrial-Engineering-Internship---Baltimore-MD_R10262103",
+   "source": "zapply",
+   "company": "Northrop Grumman",
+   "title": "2027 Industrial Engineering Internship - Baltimore MD",
+   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Industrial-Engineering-Internship---Baltimore-MD_R10262103",
+   "locations": [
+    "United States-Maryland-Baltimore"
+   ],
+   "terms": [
+    "2027"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": "Hardware & Engineering",
+   "date_posted": 1795600082,
+   "date_updated": 1795600082,
+   "active": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "northrop-grumman_2027-industrial-engineering-internship-baltimore-md",
+   "sources": [
+    "zapply"
+   ],
+   "urls": [
+    "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Industrial-Engineering-Internship---Baltimore-MD_R10262103"
+   ],
+   "latest_posted": 1795600082,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 0
+   },
+   "score": 46,
+   "eligibility": "unknown",
+   "eligibility_note": "page says nothing about graduation year",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   },
+   "logo": "https://storage.googleapis.com/simplify-imgs/companies/238c95d8-0d6e-4717-b28c-078b16d675d7/logo.png",
+   "logo_slug": "Northrop-Grumman"
+  },
+  {
    "id": "recruitment.html",
    "source": "speedyapply",
    "company": "Arete",
@@ -15643,8 +16066,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795596478,
-   "date_updated": 1795596478,
+   "date_posted": 1795600081,
+   "date_updated": 1795600081,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -15665,7 +16088,7 @@
    "urls": [
     "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=585838"
    ],
-   "latest_posted": 1795596478,
+   "latest_posted": 1795600081,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -15694,8 +16117,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795596478,
-   "date_updated": 1795596478,
+   "date_posted": 1795600081,
+   "date_updated": 1795600081,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -15716,7 +16139,7 @@
    "urls": [
     "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineering-Intern--Summer-2027-_01890983"
    ],
-   "latest_posted": 1795596478,
+   "latest_posted": 1795600081,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -15761,8 +16184,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795596478,
-   "date_updated": 1795596478,
+   "date_posted": 1795600081,
+   "date_updated": 1795600081,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -15779,14 +16202,12 @@
    "key": "sharkninja_summer-2027-software-development-test-engineering-co-op-may-255c18",
    "sources": [
     "speedyapply",
-    "zapply",
-    "boards"
+    "zapply"
    ],
    "urls": [
-    "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725867006",
-    "https://boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725867006"
+    "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725867006"
    ],
-   "latest_posted": 1795596478,
+   "latest_posted": 1795600081,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -15833,8 +16254,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795596478,
-   "date_updated": 1795596478,
+   "date_posted": 1795600081,
+   "date_updated": 1795600081,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -15855,7 +16276,7 @@
    "urls": [
     "https://jobs.dayforcehcm.com/en-US/yss/candidateportal/jobs/4902"
    ],
-   "latest_posted": 1795596478,
+   "latest_posted": 1795600081,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -15868,144 +16289,6 @@
    "score": 46,
    "eligibility": "unknown",
    "eligibility_note": "not checked (board can't be read server-side)"
-  },
-  {
-   "id": "XMLNAME-2027-Software-Engineering-Intern---Colorado-Springs-CO_R10261918",
-   "source": "zapply",
-   "company": "Northrop Grumman",
-   "title": "2027 Software Engineering Intern - Colorado Springs CO",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Colorado-Springs/XMLNAME-2027-Software-Engineering-Intern---Colorado-Springs-CO_R10261918",
-   "locations": [
-    "United States-Colorado-Colorado..."
-   ],
-   "terms": [
-    "2027"
-   ],
-   "degrees": [],
-   "sponsorship": "Other",
-   "category": "Software Engineering",
-   "date_posted": 1795596478,
-   "date_updated": 1795596478,
-   "active": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [],
-   "key": "northrop-grumman_2027-software-engineering-intern-colorado-springs-co",
-   "sources": [
-    "zapply"
-   ],
-   "urls": [
-    "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Colorado-Springs/XMLNAME-2027-Software-Engineering-Intern---Colorado-Springs-CO_R10261918"
-   ],
-   "latest_posted": 1795596478,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
-   },
-   "score": 46,
-   "eligibility": "unknown",
-   "eligibility_note": "page says nothing about graduation year",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": false,
-    "upperclass": "",
-    "v": 1
-   },
-   "logo": "https://storage.googleapis.com/simplify-imgs/companies/238c95d8-0d6e-4717-b28c-078b16d675d7/logo.png",
-   "logo_slug": "Northrop-Grumman"
-  },
-  {
-   "id": "XMLNAME-2027-Industrial-Engineering-Internship---Baltimore-MD_R10262103",
-   "source": "zapply",
-   "company": "Northrop Grumman",
-   "title": "2027 Industrial Engineering Internship - Baltimore MD",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Industrial-Engineering-Internship---Baltimore-MD_R10262103",
-   "locations": [
-    "United States-Maryland-Baltimore"
-   ],
-   "terms": [
-    "2027"
-   ],
-   "degrees": [],
-   "sponsorship": "Other",
-   "category": "Hardware & Engineering",
-   "date_posted": 1795596478,
-   "date_updated": 1795596478,
-   "active": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [],
-   "key": "northrop-grumman_2027-industrial-engineering-internship-baltimore-md",
-   "sources": [
-    "zapply"
-   ],
-   "urls": [
-    "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Industrial-Engineering-Internship---Baltimore-MD_R10262103"
-   ],
-   "latest_posted": 1795596478,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
-   },
-   "score": 46,
-   "eligibility": "unknown",
-   "eligibility_note": "page says nothing about graduation year",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": false,
-    "upperclass": "",
-    "v": 1
-   },
-   "logo": "https://storage.googleapis.com/simplify-imgs/companies/238c95d8-0d6e-4717-b28c-078b16d675d7/logo.png",
-   "logo_slug": "Northrop-Grumman"
   },
   {
    "id": "012a18bf-8f04-4357-86eb-2b1356928317",
@@ -16171,7 +16454,7 @@
     "https://job-boards.greenhouse.io/bandwidth/jobs/8414430",
     "https://job-boards.greenhouse.io/bandwidth/jobs/8414436"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -16381,7 +16664,7 @@
     "https://go.vansh.nyc/1KY",
     "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-Timing-and-Energy-Software_J-00358478"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -16454,7 +16737,7 @@
     "https://signetjewelers.wd1.myworkdayjobs.com/en-US/signetcorporatecareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84703",
     "https://signetjewelers.wd1.myworkdayjobs.com/en-US/signetcorporatecareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84709"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -16568,7 +16851,7 @@
    "urls": [
     "https://jobs.ashbyhq.com/apex-technology-inc/744ea544-2601-4e58-8fac-94ea300653e3"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -16871,6 +17154,148 @@
    "eligibility_note": "not checked (board can't be read server-side)"
   },
   {
+   "id": "AECOM2:744000163552819",
+   "source": "boards",
+   "company": "AECOM",
+   "title": "Engineering Intern",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000163552819",
+   "locations": [
+    "Cleveland, OH"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [
+    "Bachelor's"
+   ],
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1795556858,
+   "date_updated": 1795556858,
+   "active": true,
+   "discovered": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "bachelors",
+   "keyword_hits": [],
+   "key": "aecom_engineering-intern",
+   "sources": [
+    "boards"
+   ],
+   "urls": [
+    "https://jobs.smartrecruiters.com/AECOM2/744000163552819"
+   ],
+   "latest_posted": 1795556858,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 0
+   },
+   "score": 46,
+   "eligibility": "unknown",
+   "eligibility_note": "page says nothing about graduation year",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   },
+   "logo": "https://storage.googleapis.com/simplify-imgs/companies/06be201d-a0aa-4b4c-9c51-01d3fb8dfd7f/logo.png",
+   "logo_slug": "AECOM"
+  },
+  {
+   "id": "AECOM2:744000163534449",
+   "source": "boards",
+   "company": "AECOM",
+   "title": "Traffic Engineering Intern",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000163534449",
+   "locations": [
+    "Columbus, OH"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1795548129,
+   "date_updated": 1795548129,
+   "active": true,
+   "discovered": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "aecom_traffic-engineering-intern",
+   "sources": [
+    "boards"
+   ],
+   "urls": [
+    "https://jobs.smartrecruiters.com/AECOM2/744000163534449"
+   ],
+   "latest_posted": 1795548129,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 0
+   },
+   "score": 46,
+   "eligibility": "unknown",
+   "eligibility_note": "page says nothing about graduation year",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   },
+   "logo": "https://storage.googleapis.com/simplify-imgs/companies/06be201d-a0aa-4b4c-9c51-01d3fb8dfd7f/logo.png",
+   "logo_slug": "AECOM"
+  },
+  {
    "id": "e92d00f1-04d2-4b3d-a3c8-bf0b5d4f525c",
    "source": "vanshb03",
    "company": "Draper",
@@ -17040,21 +17465,21 @@
   },
   {
    "id": "XMLNAME-2027-Software-Engineering-Intern---Boulder-CO_R10257798",
-   "source": "speedyapply",
+   "source": "zapply",
    "company": "Northrop Grumman",
    "title": "2027 Software Engineering Intern - Boulder CO",
-   "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Colorado-Boulder/XMLNAME-2027-Software-Engineering-Intern---Boulder-CO_R10257798",
+   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Boulder/XMLNAME-2027-Software-Engineering-Intern---Boulder-CO_R10257798",
    "locations": [
-    "Boulder, CO"
+    "United States-Colorado-Boulder"
    ],
    "terms": [
     "2027"
    ],
    "degrees": [],
    "sponsorship": "Other",
-   "category": null,
-   "date_posted": 1795510078,
-   "date_updated": 1795510078,
+   "category": "Software Engineering",
+   "date_posted": 1795513682,
+   "date_updated": 1795513682,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -17070,14 +17495,14 @@
    "keyword_hits": [],
    "key": "northrop-grumman_2027-software-engineering-intern-boulder-co",
    "sources": [
-    "speedyapply",
-    "zapply"
+    "zapply",
+    "speedyapply"
    ],
    "urls": [
-    "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Colorado-Boulder/XMLNAME-2027-Software-Engineering-Intern---Boulder-CO_R10257798",
-    "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Boulder/XMLNAME-2027-Software-Engineering-Intern---Boulder-CO_R10257798"
+    "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Boulder/XMLNAME-2027-Software-Engineering-Intern---Boulder-CO_R10257798",
+    "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Colorado-Boulder/XMLNAME-2027-Software-Engineering-Intern---Boulder-CO_R10257798"
    ],
-   "latest_posted": 1795510078,
+   "latest_posted": 1795513682,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -17110,6 +17535,142 @@
    "logo_slug": "Northrop-Grumman"
   },
   {
+   "id": "744000163379509",
+   "source": "zapply",
+   "company": "Veolia Environnement SA",
+   "title": "Project Engineering Intern",
+   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163379509",
+   "locations": [
+    "Minnetonka, MN"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Offers Sponsorship",
+   "category": "Hardware & Engineering",
+   "date_posted": 1795513682,
+   "date_updated": 1795513682,
+   "active": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "veolia-environnement-sa_project-engineering-intern",
+   "sources": [
+    "zapply",
+    "boards"
+   ],
+   "urls": [
+    "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163379509"
+   ],
+   "latest_posted": 1795513682,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 0
+   },
+   "score": 46,
+   "eligibility": "unknown",
+   "eligibility_note": "page says nothing about graduation year",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   }
+  },
+  {
+   "id": "744000163379489",
+   "source": "zapply",
+   "company": "Veolia Environnement SA",
+   "title": "Projects Engineering Intern",
+   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163379489",
+   "locations": [
+    "Minnetonka, MN"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Offers Sponsorship",
+   "category": "Hardware & Engineering",
+   "date_posted": 1795513682,
+   "date_updated": 1795513682,
+   "active": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "veolia-environnement-sa_projects-engineering-intern",
+   "sources": [
+    "zapply",
+    "boards"
+   ],
+   "urls": [
+    "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163379489"
+   ],
+   "latest_posted": 1795513682,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 0
+   },
+   "score": 46,
+   "eligibility": "unknown",
+   "eligibility_note": "page says nothing about graduation year",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   }
+  },
+  {
    "id": "XMLNAME-2027-Software-Engineer-Intern---Linthicum-Maryland_R10248910",
    "source": "speedyapply",
    "company": "Northrop Grumman",
@@ -17124,8 +17685,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795510078,
-   "date_updated": 1795510078,
+   "date_posted": 1795513681,
+   "date_updated": 1795513681,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -17146,7 +17707,7 @@
    "urls": [
     "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Linthicum-Maryland_R10248910"
    ],
-   "latest_posted": 1795510078,
+   "latest_posted": 1795513681,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -17193,8 +17754,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795510078,
-   "date_updated": 1795510078,
+   "date_posted": 1795513681,
+   "date_updated": 1795513681,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -17215,7 +17776,7 @@
    "urls": [
     "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Digital-Complaint-System-Developer_R0193480"
    ],
-   "latest_posted": 1795510078,
+   "latest_posted": 1795513681,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -17267,8 +17828,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795510078,
-   "date_updated": 1795510078,
+   "date_posted": 1795513681,
+   "date_updated": 1795513681,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -17289,7 +17850,7 @@
    "urls": [
     "https://careers-viasat.icims.com/jobs/10478/job"
    ],
-   "latest_posted": 1795510078,
+   "latest_posted": 1795513681,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -17320,140 +17881,6 @@
    },
    "logo": "https://storage.googleapis.com/simplify-imgs/companies/88ef141e-da27-4d97-9a58-3df6a16cf16e/logo.png",
    "logo_slug": "ViaSat"
-  },
-  {
-   "id": "744000163379509",
-   "source": "zapply",
-   "company": "Veolia Environnement SA",
-   "title": "Project Engineering Intern",
-   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163379509",
-   "locations": [
-    "Minnetonka, MN"
-   ],
-   "terms": [
-    "Summer 2027 (year not stated)"
-   ],
-   "degrees": [],
-   "sponsorship": "Offers Sponsorship",
-   "category": "Hardware & Engineering",
-   "date_posted": 1795510078,
-   "date_updated": 1795510078,
-   "active": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [],
-   "key": "veolia-environnement-sa_project-engineering-intern",
-   "sources": [
-    "zapply"
-   ],
-   "urls": [
-    "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163379509"
-   ],
-   "latest_posted": 1795510078,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
-   },
-   "score": 46,
-   "eligibility": "unknown",
-   "eligibility_note": "page says nothing about graduation year",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": false,
-    "upperclass": "",
-    "v": 1
-   }
-  },
-  {
-   "id": "744000163379489",
-   "source": "zapply",
-   "company": "Veolia Environnement SA",
-   "title": "Projects Engineering Intern",
-   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163379489",
-   "locations": [
-    "Minnetonka, MN"
-   ],
-   "terms": [
-    "Summer 2027 (year not stated)"
-   ],
-   "degrees": [],
-   "sponsorship": "Offers Sponsorship",
-   "category": "Hardware & Engineering",
-   "date_posted": 1795510078,
-   "date_updated": 1795510078,
-   "active": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [],
-   "key": "veolia-environnement-sa_projects-engineering-intern",
-   "sources": [
-    "zapply"
-   ],
-   "urls": [
-    "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163379489"
-   ],
-   "latest_posted": 1795510078,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
-   },
-   "score": 46,
-   "eligibility": "unknown",
-   "eligibility_note": "page says nothing about graduation year",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": false,
-    "upperclass": "",
-    "v": 1
-   }
   },
   {
    "id": "bdaa94bb-ca0c-4652-bdc7-e706034830bc",
@@ -17562,6 +17989,76 @@
    "eligibility_note": "not checked (board can't be read server-side)",
    "logo": "https://storage.googleapis.com/simplify-imgs/companies/ee618baa-00a6-40a4-a272-ee5c1f9a73dd/logo.png",
    "logo_slug": "Zoll"
+  },
+  {
+   "id": "VeoliaEnvironnementSA:744000163376109",
+   "source": "boards",
+   "company": "Veolia",
+   "title": "Assemblies Engineering intern",
+   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163376109",
+   "locations": [
+    "Minnetonka, MN"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1795486830,
+   "date_updated": 1795486830,
+   "active": true,
+   "discovered": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "veolia_assemblies-engineering-intern",
+   "sources": [
+    "boards"
+   ],
+   "urls": [
+    "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163376109"
+   ],
+   "latest_posted": 1795486830,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 0
+   },
+   "score": 46,
+   "eligibility": "unknown",
+   "eligibility_note": "page says nothing about graduation year",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   },
+   "logo": "https://storage.googleapis.com/simplify-imgs/companies/2eefb80a-fa51-4425-b381-cc8a88b018c6/logo.png",
+   "logo_slug": "Veolia"
   },
   {
    "id": "ed059136-4293-4442-965e-26d3b5e4e8f7",
@@ -17713,7 +18210,7 @@
    "urls": [
     "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181"
    ],
-   "latest_posted": 1795596478,
+   "latest_posted": 1795513682,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -17984,7 +18481,7 @@
     "https://go.vansh.nyc/1Ip",
     "https://careers-qinetiqus.icims.com/jobs/12880/software-engineer-intern/job"
    ],
-   "latest_posted": 1795596478,
+   "latest_posted": 1795600081,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -18220,7 +18717,7 @@
     "https://go.vansh.nyc/1Ht",
     "https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007"
    ],
-   "latest_posted": 1795596478,
+   "latest_posted": 1795600081,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -18270,12 +18767,10 @@
    "term_unknown": true,
    "key": "workstream_wearable-devices-engineer-intern",
    "sources": [
-    "simplify",
-    "boards"
+    "simplify"
    ],
    "urls": [
-    "https://job-boards.greenhouse.io/workstream/jobs/6268345004",
-    "https://boards.greenhouse.io/workstream/jobs/6268345004"
+    "https://job-boards.greenhouse.io/workstream/jobs/6268345004"
    ],
    "latest_posted": 1795467575,
    "breakdown": {
@@ -18414,252 +18909,65 @@
    "eligibility_note": "not checked (board can't be read server-side)"
   },
   {
-   "id": "d788e45c-4bf7-4d61-b515-858b6ad9c89f",
-   "source": "vanshb03",
-   "company": "ViaSat",
-   "title": "Embedded Software Engineer Intern",
-   "url": "https://go.vansh.nyc/1Hz",
+   "id": "kineticsystems:c05daaa9-531d-4b28-99cb-54af82db65c2",
+   "source": "boards",
+   "company": "Kinetic Systems",
+   "title": "Clinical AI Research Fellowship",
+   "url": "https://jobs.ashbyhq.com/kineticsystems/c05daaa9-531d-4b28-99cb-54af82db65c2",
    "locations": [
-    "Tempe, AZ"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's"
-   ],
-   "sponsorship": "Other",
-   "category": null,
-   "date_posted": 1795454820,
-   "date_updated": 1795478714,
-   "active": true,
-   "company_url": "",
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "bachelors",
-   "keyword_hits": [],
-   "key": "viasat_embedded-software-engineer-intern",
-   "sources": [
-    "vanshb03",
-    "simplify"
-   ],
-   "urls": [
-    "https://go.vansh.nyc/1Hz",
-    "https://careers.viasat.com/jobs/10478?icims=1&lang=en-us"
-   ],
-   "latest_posted": 1795454820,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
-   },
-   "score": 46,
-   "eligibility": "unknown",
-   "eligibility_note": "not checked (board can't be read server-side)",
-   "logo": "https://storage.googleapis.com/simplify-imgs/companies/88ef141e-da27-4d97-9a58-3df6a16cf16e/logo.png",
-   "logo_slug": "ViaSat"
-  },
-  {
-   "id": "44661bd9-b43c-446d-a232-8a1d4bd6d3c6",
-   "source": "simplify",
-   "company": "APEX Analytix",
-   "title": "Software Engineer Intern - Platform Tooling",
-   "url": "https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19",
-   "locations": [
-    "Greensboro, NC"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's"
-   ],
-   "sponsorship": "Other",
-   "category": "Software",
-   "date_posted": 1795448995,
-   "date_updated": 1795449099,
-   "active": true,
-   "company_url": "https://simplify.jobs/c/APEX-Analytix",
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "bachelors",
-   "keyword_hits": [],
-   "key": "apex-analytix_software-engineer-intern-platform-tooling",
-   "sources": [
-    "simplify"
-   ],
-   "urls": [
-    "https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19"
-   ],
-   "latest_posted": 1795448995,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
-   },
-   "score": 46,
-   "eligibility": "ok",
-   "eligibility_note": "page mentions freshman/sophomore/underclassmen",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": true,
-    "upperclass": "",
-    "v": 1
-   },
-   "logo": "https://storage.googleapis.com/simplify-imgs/companies/225b9f7a-90d6-43e7-9104-01955fb2090c/logo.png",
-   "logo_slug": "APEX-Analytix"
-  },
-  {
-   "id": "d7d8a9eb-0551-4558-b3e1-2102044cadcc",
-   "source": "vanshb03",
-   "company": "Benchling",
-   "title": "Software Engineer Intern",
-   "url": "https://go.vansh.nyc/1GP",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "category": null,
-   "date_posted": 1795444593,
-   "date_updated": 1795446513,
-   "active": true,
-   "company_url": "",
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "bachelors",
-   "keyword_hits": [],
-   "key": "benchling_software-engineer-intern",
-   "sources": [
-    "vanshb03",
-    "simplify",
-    "speedyapply",
-    "zapply"
-   ],
-   "urls": [
-    "https://go.vansh.nyc/1GP",
-    "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099"
-   ],
-   "latest_posted": 1795510078,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
-   },
-   "score": 46,
-   "eligibility": "unknown",
-   "eligibility_note": "not checked (board can't be read server-side)",
-   "logo": "https://storage.googleapis.com/simplify-imgs/companies/f1069582-60c3-4b8e-a604-def16a34fb98/logo.png",
-   "logo_slug": "Benchling"
-  },
-  {
-   "id": "Associate-Customer-Quality-Engineer-Co-op_R29223",
-   "source": "zapply",
-   "company": "Bose",
-   "title": "Customer Quality Engineer Co-op",
-   "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MI---Bloomfield-Hills/Associate-Customer-Quality-Engineer-Co-op_R29223",
-   "locations": [
-    "US, MI - Bloomfield Hills"
+    "Remote",
+    "San Francisco"
    ],
    "terms": [
     "Summer 2027 (year not stated)"
    ],
    "degrees": [],
-   "sponsorship": "Offers Sponsorship",
-   "category": "Software Engineering",
-   "date_posted": 1795423678,
-   "date_updated": 1795423678,
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1794595816,
+   "date_updated": 1794595816,
    "active": true,
+   "discovered": true,
    "tier": 3,
    "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
+   "role": "program",
+   "early_career": "strong",
+   "location_class": "priority",
    "outside_us_only": false,
    "excluded": false,
    "graduate_title": false,
    "citizens_only": false,
    "citizenship_blocked": false,
    "degree_class": "unknown",
-   "keyword_hits": [],
-   "key": "bose_customer-quality-engineer-co-op",
+   "keyword_hits": [
+    "ai"
+   ],
+   "key": "kinetic-systems_clinical-ai-research-fellowship",
    "sources": [
-    "zapply"
+    "boards"
    ],
    "urls": [
-    "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MI---Bloomfield-Hills/Associate-Customer-Quality-Engineer-Co-op_R29223"
+    "https://jobs.ashbyhq.com/kineticsystems/c05daaa9-531d-4b28-99cb-54af82db65c2"
    ],
-   "latest_posted": 1795423678,
+   "latest_posted": 1794595816,
    "breakdown": {
-    "role": 30,
+    "role": 20,
     "tier": 0,
-    "early_career": 0,
+    "early_career": 45,
     "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
+    "location": 15,
+    "freshness": 0,
+    "keywords": 3
    },
-   "score": 46,
-   "eligibility": "unknown",
-   "eligibility_note": "page says nothing about graduation year",
+   "score": 88,
+   "eligibility": "ineligible",
+   "eligibility_note": "page asks for PhD students",
    "posting_facts": {
     "fulltime_job": false,
     "fulltime_ranges": [],
     "gone": false,
     "grad_ranges": [],
-    "graduate_only": "",
+    "graduate_only": "PhD",
     "graduate_title": false,
     "not_enrolled": false,
     "prior_internship": false,
@@ -18669,182 +18977,7 @@
     "underclass": false,
     "upperclass": "",
     "v": 1
-   },
-   "logo": "https://storage.googleapis.com/simplify-imgs/companies/45c3820e-22f1-49ed-9fcb-9a22d943f0ba/logo.png",
-   "logo_slug": "Bose"
-  },
-  {
-   "id": "Software-Engineering-Intern_J2472697",
-   "source": "zapply",
-   "company": "Jabil",
-   "title": "Software Engineering Intern",
-   "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Austin-TX/Software-Engineering-Intern_J2472697",
-   "locations": [
-    "Austin, TX"
-   ],
-   "terms": [
-    "Summer 2027 (year not stated)"
-   ],
-   "degrees": [],
-   "sponsorship": "Offers Sponsorship",
-   "category": "Software Engineering",
-   "date_posted": 1795423678,
-   "date_updated": 1795423678,
-   "active": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [],
-   "key": "jabil_software-engineering-intern",
-   "sources": [
-    "zapply"
-   ],
-   "urls": [
-    "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Austin-TX/Software-Engineering-Intern_J2472697"
-   ],
-   "latest_posted": 1795423678,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
-   },
-   "score": 46,
-   "eligibility": "ok",
-   "eligibility_note": "page mentions freshman/sophomore/underclassmen",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": true,
-    "upperclass": "",
-    "v": 1
-   },
-   "logo": "https://storage.googleapis.com/simplify-imgs/companies/051f591a-22c2-4254-aec5-c3ee7c82b288/logo.png",
-   "logo_slug": "Jabil"
-  },
-  {
-   "id": "99828",
-   "source": "zapply",
-   "company": "WSP",
-   "title": "Water Resources Engineering Intern - Summer 2027",
-   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99828",
-   "locations": [
-    "Redmond, WA, United States"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "sponsorship": "Other",
-   "category": "Hardware & Engineering",
-   "date_posted": 1795423678,
-   "date_updated": 1795423678,
-   "active": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [],
-   "key": "wsp_water-resources-engineering-intern-summer-2027",
-   "sources": [
-    "zapply"
-   ],
-   "urls": [
-    "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99828"
-   ],
-   "latest_posted": 1795423678,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
-   },
-   "score": 46,
-   "eligibility": "unknown",
-   "eligibility_note": "not checked (board can't be read server-side)",
-   "logo": "https://storage.googleapis.com/simplify-imgs/companies/436c8aeb-0c3d-41ee-b02b-3d1b7c275a77/logo.png",
-   "logo_slug": "WSP"
-  },
-  {
-   "id": "Communications-Engineering-Intern",
-   "source": "zapply",
-   "company": "MITRE",
-   "title": "Communications Engineering Intern",
-   "url": "https://careers.mitre.org/us/en/job/R118100/Communications-Engineering-Intern",
-   "locations": [
-    "Bedford, Massachusetts"
-   ],
-   "terms": [
-    "Summer 2027 (year not stated)"
-   ],
-   "degrees": [],
-   "sponsorship": "Other",
-   "category": "Hardware & Engineering",
-   "date_posted": 1795423678,
-   "date_updated": 1795423678,
-   "active": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [],
-   "key": "mitre_communications-engineering-intern",
-   "sources": [
-    "zapply"
-   ],
-   "urls": [
-    "https://careers.mitre.org/us/en/job/R118100/Communications-Engineering-Intern"
-   ],
-   "latest_posted": 1795423678,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
-   },
-   "score": 46,
-   "eligibility": "unknown",
-   "eligibility_note": "not checked (board can't be read server-side)"
+   }
   },
   {
    "id": "6ab5bc02b3db59402d0fecc2",
@@ -18966,7 +19099,7 @@
    "urls": [
     "https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947"
    ],
-   "latest_posted": 1794041278,
+   "latest_posted": 1794044881,
    "breakdown": {
     "role": 30,
     "tier": 15,
@@ -19185,7 +19318,7 @@
    "urls": [
     "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413"
    ],
-   "latest_posted": 1794041278,
+   "latest_posted": 1794044881,
    "breakdown": {
     "role": 30,
     "tier": 15,
@@ -19417,20 +19550,20 @@
    "eligibility": "ineligible",
    "eligibility_note": "page asks for master's students",
    "posting_facts": {
-    "v": 1,
-    "gone": false,
-    "not_enrolled": false,
     "fulltime_job": false,
-    "returning_only": false,
-    "graduate_title": false,
-    "graduate_only": "master's",
-    "prior_internship": false,
     "fulltime_ranges": [],
-    "relative_grad": false,
-    "standing": "",
+    "gone": false,
     "grad_ranges": [],
+    "graduate_only": "master's",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
     "underclass": false,
-    "upperclass": ""
+    "upperclass": "",
+    "v": 1
    }
   },
   {
@@ -19876,81 +20009,6 @@
    }
   },
   {
-   "id": "iconiqhandshake:8386455",
-   "source": "boards",
-   "company": "ICONIQ Capital",
-   "title": "2027 AI Engineering Intern",
-   "url": "https://boards.greenhouse.io/iconiqhandshake/jobs/8386455",
-   "locations": [
-    "New York, New York"
-   ],
-   "terms": [
-    "2027"
-   ],
-   "degrees": [],
-   "sponsorship": "Other",
-   "category": null,
-   "date_posted": 1794601419,
-   "date_updated": 1794601419,
-   "active": true,
-   "discovered": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "priority",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [
-    "ai"
-   ],
-   "key": "iconiq-capital_2027-ai-engineering-intern",
-   "sources": [
-    "boards"
-   ],
-   "urls": [
-    "https://boards.greenhouse.io/iconiqhandshake/jobs/8386455"
-   ],
-   "latest_posted": 1794601419,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 15,
-    "freshness": 0,
-    "keywords": 3
-   },
-   "score": 53,
-   "eligibility": "ineligible",
-   "eligibility_note": "page requires graduation 2028",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [
-     [
-      2028,
-      2028
-     ]
-    ],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": false,
-    "upperclass": "rising seniors",
-    "v": 1
-   }
-  },
-  {
    "id": "dda69a41-7bb7-4af7-8916-fb802635f0bb",
    "source": "simplify",
    "company": "Palantir",
@@ -20077,7 +20135,7 @@
    "urls": [
     "https://job-boards.greenhouse.io/addepar1/jobs/8927543002"
    ],
-   "latest_posted": 1794386878,
+   "latest_posted": 1794390481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -20267,8 +20325,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795078078,
-   "date_updated": 1795078078,
+   "date_posted": 1795081681,
+   "date_updated": 1795081681,
    "active": true,
    "tier": 1,
    "company_key": "microsoft",
@@ -20291,7 +20349,7 @@
    "urls": [
     "https://apply.careers.microsoft.com/careers/job/1970393557075457"
    ],
-   "latest_posted": 1795078078,
+   "latest_posted": 1795081681,
    "breakdown": {
     "role": 18,
     "tier": 20,
@@ -20542,11 +20600,11 @@
    }
   },
   {
-   "id": "6aabf834636cddf7396f1783",
+   "id": "6aabf9a43e3ce93970c7af29",
    "source": "jobright",
    "company": "AFB International",
    "title": "Engineering Intern",
-   "url": "https://jobright.ai/jobs/info/6aabf834636cddf7396f1783",
+   "url": "https://jobright.ai/jobs/info/6aabf9a43e3ce93970c7af29",
    "locations": [
     "Aurora, MO"
    ],
@@ -20577,7 +20635,7 @@
     "jobright"
    ],
    "urls": [
-    "https://jobright.ai/jobs/info/6aabf834636cddf7396f1783"
+    "https://jobright.ai/jobs/info/6aabf9a43e3ce93970c7af29"
    ],
    "latest_posted": 1795953600,
    "breakdown": {
@@ -20722,7 +20780,7 @@
     "https://hq-lifeway.icims.com/jobs/27217/job?mobile=true&needsRedirect=false",
     "https://hq-lifeway.icims.com/jobs/27217/summer-internship-%7c-software-engineer-full-stack-%7c-back-end/job"
    ],
-   "latest_posted": 1795510078,
+   "latest_posted": 1795513681,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -20800,7 +20858,7 @@
     "https://hq-lifeway.icims.com/jobs/27216/job?mobile=true&needsRedirect=false",
     "https://hq-lifeway.icims.com/jobs/27216/summer-internship-%7c-front-end-engineer/job"
    ],
-   "latest_posted": 1795510078,
+   "latest_posted": 1795513681,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -20830,74 +20888,6 @@
     "relative_grad": false,
     "returning_only": false,
     "standing": "completed at least two years of study",
-    "underclass": false,
-    "upperclass": "",
-    "v": 1
-   }
-  },
-  {
-   "id": "scoutspace:5489233008",
-   "source": "boards",
-   "company": "Scout Space",
-   "title": "GNC and Astrodynamics Engineering Intern (Summer 2027)",
-   "url": "https://boards.greenhouse.io/scoutspace/jobs/5489233008",
-   "locations": [
-    "Reston, VA - Remote"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "sponsorship": "Other",
-   "category": null,
-   "date_posted": 1795102673,
-   "date_updated": 1795102673,
-   "active": true,
-   "discovered": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "priority",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [],
-   "key": "scout-space_gnc-and-astrodynamics-engineering-intern-summer-2027",
-   "sources": [
-    "boards"
-   ],
-   "urls": [
-    "https://boards.greenhouse.io/scoutspace/jobs/5489233008"
-   ],
-   "latest_posted": 1795102673,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 15,
-    "freshness": 0,
-    "keywords": 0
-   },
-   "score": 50,
-   "eligibility": "ineligible",
-   "eligibility_note": "page asks for master's students",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [],
-    "graduate_only": "master's",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
     "underclass": false,
     "upperclass": "",
     "v": 1
@@ -21100,7 +21090,7 @@
    "urls": [
     "https://job-boards.greenhouse.io/addepar1/jobs/8927531002"
    ],
-   "latest_posted": 1794386878,
+   "latest_posted": 1794390481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -21220,8 +21210,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1794041278,
-   "date_updated": 1794041278,
+   "date_posted": 1794044881,
+   "date_updated": 1794044881,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -21242,7 +21232,7 @@
    "urls": [
     "https://ttmtech.wd5.myworkdayjobs.com/en-US/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253"
    ],
-   "latest_posted": 1794041278,
+   "latest_posted": 1794044881,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -21427,8 +21417,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
+   "date_posted": 1795686481,
+   "date_updated": 1795686481,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -21451,7 +21441,7 @@
    "urls": [
     "https://jobs.ashbyhq.com/apex-technology-inc/692bb497-59ba-44df-bacf-fffd2f7c6344"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -21472,82 +21462,6 @@
      [
       2027,
       2028
-     ]
-    ],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": false,
-    "upperclass": "",
-    "v": 1
-   }
-  },
-  {
-   "id": "XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
-   "source": "speedyapply",
-   "company": "General Motors",
-   "title": "2027 Summer Intern - Software Engineer - AV/AI Platform",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "sponsorship": "Other",
-   "category": null,
-   "date_posted": 1795596478,
-   "date_updated": 1795596478,
-   "active": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [
-    "ai"
-   ],
-   "key": "general-motors_2027-summer-intern-software-engineer-av-ai-platform",
-   "sources": [
-    "speedyapply",
-    "zapply"
-   ],
-   "urls": [
-    "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
-    "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696"
-   ],
-   "latest_posted": 1795596478,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 3
-   },
-   "score": 49,
-   "eligibility": "ineligible",
-   "eligibility_note": "page requires graduation 2027 to 2029",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [
-     [
-      2027,
-      2029
      ]
     ],
     "graduate_only": "",
@@ -21681,15 +21595,14 @@
    "sources": [
     "simplify",
     "vanshb03",
-    "speedyapply",
-    "boards"
+    "speedyapply"
    ],
    "urls": [
     "https://jobs.lever.co/exowatt/86589116-72a5-44f1-893a-1c688d15f2cf/apply",
     "https://go.vansh.nyc/1Hs",
     "https://jobs.lever.co/exowatt/86589116-72a5-44f1-893a-1c688d15f2cf"
    ],
-   "latest_posted": 1795596478,
+   "latest_posted": 1795600081,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -21710,78 +21623,6 @@
      [
       2027,
       2027
-     ]
-    ],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": false,
-    "upperclass": "",
-    "v": 1
-   }
-  },
-  {
-   "id": "Broadridge-Summer-2027-Technology-Internship-Program_JR1085773",
-   "source": "zapply",
-   "company": "Broadridge",
-   "title": "Broadridge Summer 2027 Technology Internship Program",
-   "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/New-York-NY/Broadridge-Summer-2027-Technology-Internship-Program_JR1085773",
-   "locations": [
-    "New York, NY"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [],
-   "sponsorship": "Other",
-   "category": "Other Internships",
-   "date_posted": 1796017678,
-   "date_updated": 1796017678,
-   "active": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "it",
-   "early_career": "none",
-   "location_class": "priority",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [],
-   "key": "broadridge_broadridge-summer-2027-technology-internship-program",
-   "sources": [
-    "zapply"
-   ],
-   "urls": [
-    "https://broadridge.wd5.myworkdayjobs.com/Careers/job/New-York-NY/Broadridge-Summer-2027-Technology-Internship-Program_JR1085773"
-   ],
-   "latest_posted": 1796017678,
-   "breakdown": {
-    "role": 18,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 15,
-    "freshness": 10,
-    "keywords": 0
-   },
-   "score": 48,
-   "eligibility": "ineligible",
-   "eligibility_note": "page requires graduation 2027 to 2028",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [
-     [
-      2027,
-      2028
      ]
     ],
     "graduate_only": "",
@@ -21854,6 +21695,78 @@
     "grad_ranges": [
      [
       2028,
+      2028
+     ]
+    ],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   }
+  },
+  {
+   "id": "Broadridge-Summer-2027-Technology-Internship-Program_JR1085773",
+   "source": "zapply",
+   "company": "Broadridge",
+   "title": "Broadridge Summer 2027 Technology Internship Program",
+   "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/New-York-NY/Broadridge-Summer-2027-Technology-Internship-Program_JR1085773",
+   "locations": [
+    "New York, NY"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": "Other Internships",
+   "date_posted": 1795945682,
+   "date_updated": 1795945682,
+   "active": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "it",
+   "early_career": "none",
+   "location_class": "priority",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "broadridge_broadridge-summer-2027-technology-internship-program",
+   "sources": [
+    "zapply"
+   ],
+   "urls": [
+    "https://broadridge.wd5.myworkdayjobs.com/Careers/job/New-York-NY/Broadridge-Summer-2027-Technology-Internship-Program_JR1085773"
+   ],
+   "latest_posted": 1795945682,
+   "breakdown": {
+    "role": 18,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 15,
+    "freshness": 10,
+    "keywords": 0
+   },
+   "score": 48,
+   "eligibility": "ineligible",
+   "eligibility_note": "page requires graduation 2027 to 2028",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [
+     [
+      2027,
       2028
      ]
     ],
@@ -22761,8 +22674,8 @@
    ],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
+   "date_posted": 1795686481,
+   "date_updated": 1795686481,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -22783,7 +22696,7 @@
    "urls": [
     "https://jobs.ashbyhq.com/apex-technology-inc/2d5ad921-241f-4e7a-b9ff-9d01763da88c"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -22837,8 +22750,8 @@
    ],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
+   "date_posted": 1795686481,
+   "date_updated": 1795686481,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -22860,7 +22773,7 @@
     "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Software-Engineering-Intern_2641821-2",
     "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Milpitas-CA/Software-Engineering-Intern_2641572-1"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -22905,8 +22818,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795682878,
-   "date_updated": 1795682878,
+   "date_posted": 1795686481,
+   "date_updated": 1795686481,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -22933,7 +22846,7 @@
     "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236",
     "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238"
    ],
-   "latest_posted": 1795682878,
+   "latest_posted": 1795686481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -23000,14 +22913,13 @@
    "key": "best-egg_software-engineer-intern",
    "sources": [
     "simplify",
-    "speedyapply",
-    "boards"
+    "speedyapply"
    ],
    "urls": [
     "https://jobs.lever.co/BestEgg/c29a9c21-d939-4a5a-82fd-4b1440d71392/apply",
     "https://jobs.lever.co/BestEgg/c29a9c21-d939-4a5a-82fd-4b1440d71392"
    ],
-   "latest_posted": 1795769278,
+   "latest_posted": 1795772881,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -23109,23 +23021,24 @@
    }
   },
   {
-   "id": "Software-Engineering-Intern---Circuit-Simulation_R57251-1",
-   "source": "speedyapply",
-   "company": "Cadence",
-   "title": "Software Engineering Intern - Circuit Simulation",
-   "url": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251-1",
+   "id": "NBCUniversal3:744000163602429",
+   "source": "boards",
+   "company": "NBCUniversal",
+   "title": "Universal Studios Hollywood, Finance & Strategy, Business Analytics & Industrial Engineering Internship – Summer 2027",
+   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163602429",
    "locations": [
-    "Austin, TX"
+    "Universal City, CALIFORNIA"
    ],
    "terms": [
-    "Summer 2027 (year not stated)"
+    "Summer 2027"
    ],
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795510078,
-   "date_updated": 1795510078,
+   "date_posted": 1795576188,
+   "date_updated": 1795576188,
    "active": true,
+   "discovered": true,
    "tier": 3,
    "company_key": null,
    "role": "swe",
@@ -23138,14 +23051,14 @@
    "citizenship_blocked": false,
    "degree_class": "unknown",
    "keyword_hits": [],
-   "key": "cadence_software-engineering-intern-circuit-simulation",
+   "key": "nbcuniversal_universal-studios-hollywood-finance-strategy-business-analyt-1d3ab0",
    "sources": [
-    "speedyapply"
+    "boards"
    ],
    "urls": [
-    "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251-1"
+    "https://jobs.smartrecruiters.com/NBCUniversal3/744000163602429"
    ],
-   "latest_posted": 1795510078,
+   "latest_posted": 1795576188,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -23157,20 +23070,25 @@
    },
    "score": 46,
    "eligibility": "ineligible",
-   "eligibility_note": "page asks for master's students",
+   "eligibility_note": "page requires graduating within a year of the internship",
    "posting_facts": {
     "fulltime_job": false,
     "fulltime_ranges": [],
     "gone": false,
-    "grad_ranges": [],
-    "graduate_only": "master's",
+    "grad_ranges": [
+     [
+      2027,
+      2027
+     ]
+    ],
+    "graduate_only": "",
     "graduate_title": false,
     "not_enrolled": false,
     "prior_internship": false,
-    "relative_grad": false,
+    "relative_grad": true,
     "returning_only": false,
     "standing": "",
-    "underclass": false,
+    "underclass": true,
     "upperclass": "",
     "v": 1
    }
@@ -23190,8 +23108,8 @@
    "degrees": [],
    "sponsorship": "Offers Sponsorship",
    "category": "Hardware & Engineering",
-   "date_posted": 1795510078,
-   "date_updated": 1795510078,
+   "date_posted": 1795513682,
+   "date_updated": 1795513682,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -23212,7 +23130,7 @@
    "urls": [
     "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Equipment-Engineering-Intern_JR-25645-1"
    ],
-   "latest_posted": 1795510078,
+   "latest_posted": 1795513682,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -23236,6 +23154,73 @@
      ]
     ],
     "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   }
+  },
+  {
+   "id": "Software-Engineering-Intern---Circuit-Simulation_R57251-1",
+   "source": "speedyapply",
+   "company": "Cadence",
+   "title": "Software Engineering Intern - Circuit Simulation",
+   "url": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251-1",
+   "locations": [
+    "Austin, TX"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1795513681,
+   "date_updated": 1795513681,
+   "active": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "cadence_software-engineering-intern-circuit-simulation",
+   "sources": [
+    "speedyapply"
+   ],
+   "urls": [
+    "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251-1"
+   ],
+   "latest_posted": 1795513681,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 0
+   },
+   "score": 46,
+   "eligibility": "ineligible",
+   "eligibility_note": "page asks for master's students",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "master's",
     "graduate_title": false,
     "not_enrolled": false,
     "prior_internship": false,
@@ -23354,7 +23339,8 @@
    "key": "illumio_engineering-intern-architecture-platform",
    "sources": [
     "simplify",
-    "vanshb03"
+    "vanshb03",
+    "boards"
    ],
    "urls": [
     "https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293",
@@ -23396,82 +23382,6 @@
    }
   },
   {
-   "id": "benchling:96370d1b-d35e-446b-8e26-dce088860099",
-   "source": "boards",
-   "company": "Benchling",
-   "title": "Software Engineer, Intern (Summer 2027)",
-   "url": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "category": null,
-   "date_posted": 1795444311,
-   "date_updated": 1795444311,
-   "active": true,
-   "discovered": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "bachelors",
-   "keyword_hits": [],
-   "key": "benchling_software-engineer-intern-summer-2027",
-   "sources": [
-    "boards"
-   ],
-   "urls": [
-    "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099"
-   ],
-   "latest_posted": 1795444311,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 5,
-    "keywords": 0
-   },
-   "score": 46,
-   "eligibility": "ineligible",
-   "eligibility_note": "page requires graduation 2027 to 2028",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [
-     [
-      2027,
-      2028
-     ]
-    ],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": false,
-    "upperclass": "",
-    "v": 1
-   }
-  },
-  {
    "id": "5489231008",
    "source": "speedyapply",
    "company": "Scout Space",
@@ -23489,8 +23399,8 @@
    ],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795164478,
-   "date_updated": 1795164478,
+   "date_posted": 1795168081,
+   "date_updated": 1795168081,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -23508,14 +23418,12 @@
    ],
    "key": "scout-space_computer-vision-ai-ml-engineering-intern-summer-2027",
    "sources": [
-    "speedyapply",
-    "boards"
+    "speedyapply"
    ],
    "urls": [
-    "https://job-boards.greenhouse.io/scoutspace/jobs/5489231008",
-    "https://boards.greenhouse.io/scoutspace/jobs/5489231008"
+    "https://job-boards.greenhouse.io/scoutspace/jobs/5489231008"
    ],
-   "latest_posted": 1795164478,
+   "latest_posted": 1795168081,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -23560,8 +23468,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795078078,
-   "date_updated": 1795078078,
+   "date_posted": 1795081681,
+   "date_updated": 1795081681,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -23584,7 +23492,7 @@
    "urls": [
     "https://jobs.eu.lever.co/cirrus/c5c67b95-e487-470b-97db-4c84e78e7f61"
    ],
-   "latest_posted": 1795078078,
+   "latest_posted": 1795081681,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -23603,76 +23511,6 @@
     "gone": false,
     "grad_ranges": [],
     "graduate_only": "master's",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": false,
-    "upperclass": "",
-    "v": 1
-   }
-  },
-  {
-   "id": "samsungsemiconductor:8202927003",
-   "source": "boards",
-   "company": "Samsung",
-   "title": "Intern, AI Systems Performance Engineer",
-   "url": "https://boards.greenhouse.io/samsungsemiconductor/jobs/8202927003",
-   "locations": [
-    "San Jose, California, United States"
-   ],
-   "terms": [
-    "Summer 2027 (year not stated)"
-   ],
-   "degrees": [],
-   "sponsorship": "Other",
-   "category": null,
-   "date_posted": 1794596434,
-   "date_updated": 1794596434,
-   "active": true,
-   "discovered": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [
-    "ai"
-   ],
-   "key": "samsung_intern-ai-systems-performance-engineer",
-   "sources": [
-    "boards"
-   ],
-   "urls": [
-    "https://boards.greenhouse.io/samsungsemiconductor/jobs/8202927003"
-   ],
-   "latest_posted": 1794596434,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 0,
-    "keywords": 3
-   },
-   "score": 44,
-   "eligibility": "ineligible",
-   "eligibility_note": "page asks for PhD students",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [],
-    "graduate_only": "PhD",
     "graduate_title": false,
     "not_enrolled": false,
     "prior_internship": false,
@@ -23732,7 +23570,7 @@
     "https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e/apply",
     "https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e"
    ],
-   "latest_posted": 1794386878,
+   "latest_posted": 1794390481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -23782,8 +23620,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1794127678,
-   "date_updated": 1794127678,
+   "date_posted": 1794131281,
+   "date_updated": 1794131281,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -23801,12 +23639,13 @@
    ],
    "key": "zoox_ai-engineering-intern-operational-safety-summer-2027",
    "sources": [
-    "speedyapply"
+    "speedyapply",
+    "boards"
    ],
    "urls": [
     "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1"
    ],
-   "latest_posted": 1794127678,
+   "latest_posted": 1794131281,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -23858,8 +23697,8 @@
    ],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1793868478,
-   "date_updated": 1793868478,
+   "date_posted": 1793872081,
+   "date_updated": 1793872081,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -23882,7 +23721,7 @@
    "urls": [
     "https://job-boards.greenhouse.io/roboforce/jobs/5470001008"
    ],
-   "latest_posted": 1793868478,
+   "latest_posted": 1793872081,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -23918,22 +23757,22 @@
    }
   },
   {
-   "id": "iconiqhandshake:8394060",
+   "id": "zoox:442845d1-33b0-4801-a553-7fd9b806e46f",
    "source": "boards",
-   "company": "ICONIQ Capital",
-   "title": "2027 Engineering Intern",
-   "url": "https://boards.greenhouse.io/iconiqhandshake/jobs/8394060",
+   "company": "Zoox",
+   "title": "Systems & Safety Engineering Intern [Summer 2027]",
+   "url": "https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f",
    "locations": [
-    "San Francisco, CA"
+    "Foster City, CA"
    ],
    "terms": [
-    "2027"
+    "Summer 2027"
    ],
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1794860319,
-   "date_updated": 1794860319,
+   "date_posted": 1794511146,
+   "date_updated": 1794511146,
    "active": true,
    "discovered": true,
    "tier": 3,
@@ -23948,14 +23787,14 @@
    "citizenship_blocked": false,
    "degree_class": "unknown",
    "keyword_hits": [],
-   "key": "iconiq-capital_2027-engineering-intern",
+   "key": "zoox_systems-safety-engineering-intern-summer-2027",
    "sources": [
     "boards"
    ],
    "urls": [
-    "https://boards.greenhouse.io/iconiqhandshake/jobs/8394060"
+    "https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f"
    ],
-   "latest_posted": 1794860319,
+   "latest_posted": 1794511146,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -23967,14 +23806,14 @@
    },
    "score": 41,
    "eligibility": "ineligible",
-   "eligibility_note": "page requires graduation 2028",
+   "eligibility_note": "page requires graduation 2027 to 2028",
    "posting_facts": {
     "fulltime_job": false,
     "fulltime_ranges": [],
     "gone": false,
     "grad_ranges": [
      [
-      2028,
+      2027,
       2028
      ]
     ],
@@ -23986,7 +23825,7 @@
     "returning_only": false,
     "standing": "",
     "underclass": false,
-    "upperclass": "rising seniors",
+    "upperclass": "",
     "v": 1
    }
   },
@@ -24005,8 +23844,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1794386878,
-   "date_updated": 1794386878,
+   "date_posted": 1794390481,
+   "date_updated": 1794390481,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -24027,7 +23866,7 @@
    "urls": [
     "https://jobs.ashbyhq.com/REGENT/1da518a0-9030-48d1-a58c-15d1f88f0eaa"
    ],
-   "latest_posted": 1794386878,
+   "latest_posted": 1794390481,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -24072,8 +23911,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1794041278,
-   "date_updated": 1794041278,
+   "date_posted": 1794044881,
+   "date_updated": 1794044881,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -24089,14 +23928,12 @@
    "keyword_hits": [],
    "key": "raft_full-stack-engineering-intern-summer-2027",
    "sources": [
-    "speedyapply",
-    "boards"
+    "speedyapply"
    ],
    "urls": [
-    "https://job-boards.greenhouse.io/raft/jobs/6240549004",
-    "https://boards.greenhouse.io/raft/jobs/6240549004"
+    "https://job-boards.greenhouse.io/raft/jobs/6240549004"
    ],
-   "latest_posted": 1794041278,
+   "latest_posted": 1794044881,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -24132,13 +23969,13 @@
    }
   },
   {
-   "id": "regent:1eec51d3-41c8-445f-817a-65c732a573a2",
+   "id": "studentprogram:5286753007",
    "source": "boards",
-   "company": "REGENT",
-   "title": "Actuation Engineering Intern (Summer)",
-   "url": "https://jobs.ashbyhq.com/regent/1eec51d3-41c8-445f-817a-65c732a573a2",
+   "company": "Esri",
+   "title": "Software Development Engineer Internship - St. Louis, MO",
+   "url": "https://boards.greenhouse.io/studentprogram/jobs/5286753007",
    "locations": [
-    "North Kingstown, Rhode Island, USA"
+    "St. Louis, MO"
    ],
    "terms": [
     "Summer 2027 (year not stated)"
@@ -24146,8 +23983,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1793966481,
-   "date_updated": 1793966481,
+   "date_posted": 1793917352,
+   "date_updated": 1793917352,
    "active": true,
    "discovered": true,
    "tier": 3,
@@ -24162,14 +23999,14 @@
    "citizenship_blocked": false,
    "degree_class": "unknown",
    "keyword_hits": [],
-   "key": "regent_actuation-engineering-intern-summer",
+   "key": "esri_software-development-engineer-internship-st-louis-mo",
    "sources": [
     "boards"
    ],
    "urls": [
-    "https://jobs.ashbyhq.com/regent/1eec51d3-41c8-445f-817a-65c732a573a2"
+    "https://boards.greenhouse.io/studentprogram/jobs/5286753007"
    ],
-   "latest_posted": 1793966481,
+   "latest_posted": 1793917352,
    "breakdown": {
     "role": 30,
     "tier": 0,
@@ -24181,7 +24018,7 @@
    },
    "score": 41,
    "eligibility": "ineligible",
-   "eligibility_note": "page asks for rising senior students",
+   "eligibility_note": "page asks for junior or senior students",
    "posting_facts": {
     "fulltime_job": false,
     "fulltime_ranges": [],
@@ -24195,148 +24032,7 @@
     "returning_only": false,
     "standing": "",
     "underclass": false,
-    "upperclass": "rising senior",
-    "v": 1
-   }
-  },
-  {
-   "id": "hearst:4466334009",
-   "source": "boards",
-   "company": "Hearst",
-   "title": "Software Engineering Intern",
-   "url": "https://boards.greenhouse.io/hearst/jobs/4466334009",
-   "locations": [
-    "Carmel, IN, United States"
-   ],
-   "terms": [
-    "Summer 2027 (year not stated)"
-   ],
-   "degrees": [],
-   "sponsorship": "Other",
-   "category": null,
-   "date_posted": 1793886733,
-   "date_updated": 1793886733,
-   "active": true,
-   "discovered": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "swe",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "unknown",
-   "keyword_hits": [],
-   "key": "hearst_software-engineering-intern",
-   "sources": [
-    "boards"
-   ],
-   "urls": [
-    "https://boards.greenhouse.io/hearst/jobs/4466334009"
-   ],
-   "latest_posted": 1793886733,
-   "breakdown": {
-    "role": 30,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 0,
-    "keywords": 0
-   },
-   "score": 41,
-   "eligibility": "ineligible",
-   "eligibility_note": "page requires \"Completion of junior year\"",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "Completion of junior year",
-    "underclass": false,
-    "upperclass": "",
-    "v": 1
-   }
-  },
-  {
-   "id": "usafacts:4478239009",
-   "source": "boards",
-   "company": "USAFacts",
-   "title": "AI Product Intern",
-   "url": "https://boards.greenhouse.io/usafacts/jobs/4478239009",
-   "locations": [
-    "Bellevue, WA"
-   ],
-   "terms": [
-    "Summer 2027 (year not stated)"
-   ],
-   "degrees": [
-    "Bachelor's"
-   ],
-   "sponsorship": "Other",
-   "category": null,
-   "date_posted": 1793737173,
-   "date_updated": 1793737173,
-   "active": true,
-   "discovered": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "pm",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "bachelors",
-   "keyword_hits": [
-    "ai",
-    "product"
-   ],
-   "key": "usafacts_ai-product-intern",
-   "sources": [
-    "boards"
-   ],
-   "urls": [
-    "https://boards.greenhouse.io/usafacts/jobs/4478239009"
-   ],
-   "latest_posted": 1793737173,
-   "breakdown": {
-    "role": 24,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 6,
-    "freshness": 0,
-    "keywords": 6
-   },
-   "score": 41,
-   "eligibility": "ineligible",
-   "eligibility_note": "page asks for penultimate students",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": false,
-    "upperclass": "penultimate",
+    "upperclass": "junior or senior",
     "v": 1
    }
   },
@@ -24379,7 +24075,8 @@
    "key": "illumio_product-manager-intern",
    "sources": [
     "simplify",
-    "vanshb03"
+    "vanshb03",
+    "boards"
    ],
    "urls": [
     "https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3",
@@ -24421,134 +24118,64 @@
    }
   },
   {
-   "id": "scoutspace:5489235008",
+   "id": "loftorbital:7e9d723a-6afa-495c-a3ac-4f89ef5400b5",
    "source": "boards",
-   "company": "Scout Space",
-   "title": "Systems Engineering Intern (Summer 2027)",
-   "url": "https://boards.greenhouse.io/scoutspace/jobs/5489235008",
+   "company": "Loft Orbital",
+   "title": "AI/ML Engineering Intern: System 1 Models for Reactive Space Operations",
+   "url": "https://jobs.lever.co/loftorbital/7e9d723a-6afa-495c-a3ac-4f89ef5400b5",
    "locations": [
-    "Reston, VA - Remote"
+    "Toulouse, Occitanie"
    ],
    "terms": [
-    "Summer 2027"
+    "Summer 2027 (year not stated)"
    ],
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795103100,
-   "date_updated": 1795103100,
+   "date_posted": 1794323255,
+   "date_updated": 1794323255,
    "active": true,
    "discovered": true,
    "tier": 3,
    "company_key": null,
-   "role": "it",
+   "role": "swe",
    "early_career": "none",
-   "location_class": "priority",
+   "location_class": "other",
    "outside_us_only": false,
    "excluded": false,
    "graduate_title": false,
    "citizens_only": false,
    "citizenship_blocked": false,
    "degree_class": "unknown",
-   "keyword_hits": [],
-   "key": "scout-space_systems-engineering-intern-summer-2027",
-   "sources": [
-    "boards"
-   ],
-   "urls": [
-    "https://boards.greenhouse.io/scoutspace/jobs/5489235008"
-   ],
-   "latest_posted": 1795103100,
-   "breakdown": {
-    "role": 18,
-    "tier": 0,
-    "early_career": 0,
-    "degrees": 5,
-    "location": 15,
-    "freshness": 0,
-    "keywords": 0
-   },
-   "score": 38,
-   "eligibility": "ineligible",
-   "eligibility_note": "page asks for rising juniors students",
-   "posting_facts": {
-    "fulltime_job": false,
-    "fulltime_ranges": [],
-    "gone": false,
-    "grad_ranges": [],
-    "graduate_only": "",
-    "graduate_title": false,
-    "not_enrolled": false,
-    "prior_internship": false,
-    "relative_grad": false,
-    "returning_only": false,
-    "standing": "",
-    "underclass": false,
-    "upperclass": "rising juniors",
-    "v": 1
-   }
-  },
-  {
-   "id": "usafacts:4478253009",
-   "source": "boards",
-   "company": "USAFacts",
-   "title": "Technical Product Manager Intern",
-   "url": "https://boards.greenhouse.io/usafacts/jobs/4478253009",
-   "locations": [
-    "Bellevue, WA"
-   ],
-   "terms": [
-    "Summer 2027 (year not stated)"
-   ],
-   "degrees": [
-    "Bachelor's"
-   ],
-   "sponsorship": "Other",
-   "category": null,
-   "date_posted": 1793737184,
-   "date_updated": 1793737184,
-   "active": true,
-   "discovered": true,
-   "tier": 3,
-   "company_key": null,
-   "role": "pm",
-   "early_career": "none",
-   "location_class": "us",
-   "outside_us_only": false,
-   "excluded": false,
-   "graduate_title": false,
-   "citizens_only": false,
-   "citizenship_blocked": false,
-   "degree_class": "bachelors",
    "keyword_hits": [
-    "product"
+    "ai"
    ],
-   "key": "usafacts_technical-product-manager-intern",
+   "key": "loft-orbital_ai-ml-engineering-intern-system-1-models-for-reactive-space-80ebba",
    "sources": [
     "boards"
    ],
    "urls": [
-    "https://boards.greenhouse.io/usafacts/jobs/4478253009"
+    "https://jobs.lever.co/loftorbital/7e9d723a-6afa-495c-a3ac-4f89ef5400b5"
    ],
-   "latest_posted": 1793737184,
+   "latest_posted": 1794323255,
    "breakdown": {
-    "role": 24,
+    "role": 30,
     "tier": 0,
     "early_career": 0,
     "degrees": 5,
-    "location": 6,
+    "location": 0,
     "freshness": 0,
     "keywords": 3
    },
    "score": 38,
    "eligibility": "ineligible",
-   "eligibility_note": "page asks for penultimate students",
+   "eligibility_note": "page asks for master's students",
    "posting_facts": {
     "fulltime_job": false,
     "fulltime_ranges": [],
     "gone": false,
     "grad_ranges": [],
-    "graduate_only": "",
+    "graduate_only": "master's",
     "graduate_title": false,
     "not_enrolled": false,
     "prior_internship": false,
@@ -24556,7 +24183,7 @@
     "returning_only": false,
     "standing": "",
     "underclass": false,
-    "upperclass": "penultimate",
+    "upperclass": "final-year",
     "v": 1
    }
   },
@@ -24597,10 +24224,12 @@
    ],
    "key": "paretohealth_product-manager-intern",
    "sources": [
-    "simplify"
+    "simplify",
+    "boards"
    ],
    "urls": [
-    "https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006"
+    "https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006",
+    "https://boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006"
    ],
    "latest_posted": 1793625268,
    "breakdown": {
@@ -24633,6 +24262,226 @@
    }
   },
   {
+   "id": "illumio:a047eb49-ac58-46f7-9043-b226f74a5605",
+   "source": "boards",
+   "company": "Illumio",
+   "title": "Product Design Intern",
+   "url": "https://jobs.ashbyhq.com/illumio/a047eb49-ac58-46f7-9043-b226f74a5605",
+   "locations": [
+    "Sunnyvale, California - HQ"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1795477003,
+   "date_updated": 1795477003,
+   "active": true,
+   "discovered": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "design",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [
+    "product",
+    "design"
+   ],
+   "key": "illumio_product-design-intern",
+   "sources": [
+    "boards"
+   ],
+   "urls": [
+    "https://jobs.ashbyhq.com/illumio/a047eb49-ac58-46f7-9043-b226f74a5605"
+   ],
+   "latest_posted": 1795477003,
+   "breakdown": {
+    "role": 15,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 5,
+    "keywords": 6
+   },
+   "score": 37,
+   "eligibility": "ineligible",
+   "eligibility_note": "page requires graduation 2026 to 2027",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [
+     [
+      2026,
+      2027
+     ]
+    ],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "rising seniors",
+    "v": 1
+   }
+  },
+  {
+   "id": "abridge:aab11857-7ed3-4fc5-aab3-35256601117e",
+   "source": "boards",
+   "company": "Abridge",
+   "title": "Member of Technical Staff, Intern",
+   "url": "https://jobs.ashbyhq.com/abridge/aab11857-7ed3-4fc5-aab3-35256601117e",
+   "locations": [
+    "SF Office"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1795032191,
+   "date_updated": 1795032191,
+   "active": true,
+   "discovered": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "swe",
+   "early_career": "none",
+   "location_class": "other",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "abridge_member-of-technical-staff-intern",
+   "sources": [
+    "boards"
+   ],
+   "urls": [
+    "https://jobs.ashbyhq.com/abridge/aab11857-7ed3-4fc5-aab3-35256601117e"
+   ],
+   "latest_posted": 1795032191,
+   "breakdown": {
+    "role": 30,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 0,
+    "freshness": 0,
+    "keywords": 0
+   },
+   "score": 35,
+   "eligibility": "ineligible",
+   "eligibility_note": "page wants a full-time start 2027 to 2028",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [
+     [
+      2027,
+      2028
+     ]
+    ],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   }
+  },
+  {
+   "id": "studentprogram:5286433007",
+   "source": "boards",
+   "company": "Esri",
+   "title": "Product Design Internship",
+   "url": "https://boards.greenhouse.io/studentprogram/jobs/5286433007",
+   "locations": [
+    "Redlands, CA"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1793916637,
+   "date_updated": 1793916637,
+   "active": true,
+   "discovered": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "design",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [
+    "product",
+    "design"
+   ],
+   "key": "esri_product-design-internship",
+   "sources": [
+    "boards"
+   ],
+   "urls": [
+    "https://boards.greenhouse.io/studentprogram/jobs/5286433007"
+   ],
+   "latest_posted": 1793916637,
+   "breakdown": {
+    "role": 15,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 0,
+    "keywords": 6
+   },
+   "score": 32,
+   "eligibility": "ineligible",
+   "eligibility_note": "page asks for junior or senior students",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "junior or senior",
+    "v": 1
+   }
+  },
+  {
    "id": "6265138004",
    "source": "speedyapply",
    "company": "Galaxy",
@@ -24647,8 +24496,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1795078078,
-   "date_updated": 1795078078,
+   "date_posted": 1795081681,
+   "date_updated": 1795081681,
    "active": true,
    "tier": 3,
    "company_key": null,
@@ -24669,7 +24518,7 @@
    "urls": [
     "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6265138004"
    ],
-   "latest_posted": 1795078078,
+   "latest_posted": 1795081681,
    "breakdown": {
     "role": 18,
     "tier": 0,
@@ -24705,13 +24554,13 @@
    }
   },
   {
-   "id": "pattern:c125d285-71d1-4af5-9ed2-b1f8884f2a2d",
+   "id": "zoox:6a2a0d85-f466-4177-8236-eac6e2df2e93",
    "source": "boards",
-   "company": "Pattern",
-   "title": "UX Design Intern - Summer 2027",
-   "url": "https://jobs.lever.co/pattern/c125d285-71d1-4af5-9ed2-b1f8884f2a2d",
+   "company": "Zoox",
+   "title": "UX Designer Intern [Summer 2027]",
+   "url": "https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93",
    "locations": [
-    "Lehi, UT, US"
+    "Foster City, CA"
    ],
    "terms": [
     "Summer 2027"
@@ -24719,8 +24568,8 @@
    "degrees": [],
    "sponsorship": "Other",
    "category": null,
-   "date_posted": 1793819046,
-   "date_updated": 1793819046,
+   "date_posted": 1794880791,
+   "date_updated": 1794880791,
    "active": true,
    "discovered": true,
    "tier": 3,
@@ -24737,14 +24586,14 @@
    "keyword_hits": [
     "design"
    ],
-   "key": "pattern_ux-design-intern-summer-2027",
+   "key": "zoox_ux-designer-intern-summer-2027",
    "sources": [
     "boards"
    ],
    "urls": [
-    "https://jobs.lever.co/pattern/c125d285-71d1-4af5-9ed2-b1f8884f2a2d"
+    "https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93"
    ],
-   "latest_posted": 1793819046,
+   "latest_posted": 1794880791,
    "breakdown": {
     "role": 15,
     "tier": 0,
@@ -24755,6 +24604,363 @@
     "keywords": 3
    },
    "score": 29,
+   "eligibility": "ineligible",
+   "eligibility_note": "page requires graduation 2027 to 2028",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [
+     [
+      2027,
+      2028
+     ]
+    ],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   }
+  },
+  {
+   "id": "studentprogram:5286580007",
+   "source": "boards",
+   "company": "Esri",
+   "title": "Information Technology Internship - Service Delivery",
+   "url": "https://boards.greenhouse.io/studentprogram/jobs/5286580007",
+   "locations": [
+    "Redlands, CA"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1793916678,
+   "date_updated": 1793916678,
+   "active": true,
+   "discovered": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "it",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "esri_information-technology-internship-service-delivery",
+   "sources": [
+    "boards"
+   ],
+   "urls": [
+    "https://boards.greenhouse.io/studentprogram/jobs/5286580007"
+   ],
+   "latest_posted": 1793916678,
+   "breakdown": {
+    "role": 18,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 0,
+    "keywords": 0
+   },
+   "score": 29,
+   "eligibility": "ineligible",
+   "eligibility_note": "page asks for junior or senior students",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "junior or senior",
+    "v": 1
+   }
+  },
+  {
+   "id": "studentprogram:5286385007",
+   "source": "boards",
+   "company": "Esri",
+   "title": "UX Design Internship",
+   "url": "https://boards.greenhouse.io/studentprogram/jobs/5286385007",
+   "locations": [
+    "Redlands, CA"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1793916602,
+   "date_updated": 1793916602,
+   "active": true,
+   "discovered": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "design",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [
+    "design"
+   ],
+   "key": "esri_ux-design-internship",
+   "sources": [
+    "boards"
+   ],
+   "urls": [
+    "https://boards.greenhouse.io/studentprogram/jobs/5286385007"
+   ],
+   "latest_posted": 1793916602,
+   "breakdown": {
+    "role": 15,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 0,
+    "keywords": 3
+   },
+   "score": 29,
+   "eligibility": "ineligible",
+   "eligibility_note": "page requires graduation 2027",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [
+     [
+      2027,
+      2027
+     ]
+    ],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   }
+  },
+  {
+   "id": "zoox:f35b2447-360f-4945-8ae8-16870e8d7558",
+   "source": "boards",
+   "company": "Zoox",
+   "title": "Information Technology & Applications Intern [Summer 2027]",
+   "url": "https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558",
+   "locations": [
+    "Foster City, CA"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1793648792,
+   "date_updated": 1793648792,
+   "active": true,
+   "discovered": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "it",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "zoox_information-technology-applications-intern-summer-2027",
+   "sources": [
+    "boards"
+   ],
+   "urls": [
+    "https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558"
+   ],
+   "latest_posted": 1793648792,
+   "breakdown": {
+    "role": 18,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 0,
+    "keywords": 0
+   },
+   "score": 29,
+   "eligibility": "ineligible",
+   "eligibility_note": "page requires graduation 2027 to 2028",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [
+     [
+      2027,
+      2028
+     ]
+    ],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "",
+    "v": 1
+   }
+  },
+  {
+   "id": "paretocaptiveservicesllc:4725319006",
+   "source": "boards",
+   "company": "ParetoHealth",
+   "title": "Information Technology Summer Intern",
+   "url": "https://boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725319006",
+   "locations": [
+    "Philadelphia, Pennsylvania, United States"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1793625209,
+   "date_updated": 1793625209,
+   "active": true,
+   "discovered": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "it",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "paretohealth_information-technology-summer-intern",
+   "sources": [
+    "boards"
+   ],
+   "urls": [
+    "https://boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725319006"
+   ],
+   "latest_posted": 1793625209,
+   "breakdown": {
+    "role": 18,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 0,
+    "keywords": 0
+   },
+   "score": 29,
+   "eligibility": "ineligible",
+   "eligibility_note": "page asks for rising junior students",
+   "posting_facts": {
+    "fulltime_job": false,
+    "fulltime_ranges": [],
+    "gone": false,
+    "grad_ranges": [],
+    "graduate_only": "",
+    "graduate_title": false,
+    "not_enrolled": false,
+    "prior_internship": false,
+    "relative_grad": false,
+    "returning_only": false,
+    "standing": "",
+    "underclass": false,
+    "upperclass": "rising junior",
+    "v": 1
+   }
+  },
+  {
+   "id": "studentprogram:5286365007",
+   "source": "boards",
+   "company": "Esri",
+   "title": "UX Researcher Internship",
+   "url": "https://boards.greenhouse.io/studentprogram/jobs/5286365007",
+   "locations": [
+    "Redlands, CA"
+   ],
+   "terms": [
+    "Summer 2027 (year not stated)"
+   ],
+   "degrees": [],
+   "sponsorship": "Other",
+   "category": null,
+   "date_posted": 1793916562,
+   "date_updated": 1793916562,
+   "active": true,
+   "discovered": true,
+   "tier": 3,
+   "company_key": null,
+   "role": "design",
+   "early_career": "none",
+   "location_class": "us",
+   "outside_us_only": false,
+   "excluded": false,
+   "graduate_title": false,
+   "citizens_only": false,
+   "citizenship_blocked": false,
+   "degree_class": "unknown",
+   "keyword_hits": [],
+   "key": "esri_ux-researcher-internship",
+   "sources": [
+    "boards"
+   ],
+   "urls": [
+    "https://boards.greenhouse.io/studentprogram/jobs/5286365007"
+   ],
+   "latest_posted": 1793916562,
+   "breakdown": {
+    "role": 15,
+    "tier": 0,
+    "early_career": 0,
+    "degrees": 5,
+    "location": 6,
+    "freshness": 0,
+    "keywords": 0
+   },
+   "score": 26,
    "eligibility": "ineligible",
    "eligibility_note": "page asks for junior or senior students",
    "posting_facts": {
