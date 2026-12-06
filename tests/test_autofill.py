@@ -10,6 +10,13 @@ CONFIG = {"max_per_run": 2, "max_per_day": 6, "newest_days": 14, "retry_after_da
 TODAY = "2026-12-06"
 
 
+def shipped(name):
+    """The config as committed. The copy on a Mac that has switched things on differs, by design."""
+    import subprocess, yaml
+    got = subprocess.run(["git", "show", f"HEAD:config/{name}"], cwd=ROOT, capture_output=True, text=True)
+    return yaml.safe_load(got.stdout) if got.returncode == 0 else autoprep.load_config(ROOT / "config" / name)
+
+
 def row(state="Prepped", updated="2026-12-05"):
     return {"state": state, "updated": updated}
 
@@ -58,7 +65,7 @@ class PushAndShipped(unittest.TestCase):
         self.assertIsNone(autofill.summary_push([]))
 
     def test_ships_switched_off_with_no_shell(self):
-        config = autoprep.load_config(ROOT / "config" / "autofill.yaml")
+        config = shipped("autofill.yaml")
         self.assertFalse(config["enabled"])
         self.assertFalse(any(t.startswith("Bash") for t in config["allowed_tools"]))
 

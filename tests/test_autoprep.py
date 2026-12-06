@@ -103,7 +103,9 @@ class Schedule(unittest.TestCase):
 
 class Shipped(unittest.TestCase):
     def test_ships_switched_off_with_no_general_shell(self):
-        config = autoprep.load_config()
+        import subprocess, yaml
+        got = subprocess.run(["git", "show", "HEAD:config/autoprep.yaml"], cwd=ROOT, capture_output=True, text=True)
+        config = yaml.safe_load(got.stdout) if got.returncode == 0 else autoprep.load_config()
         self.assertFalse(config["enabled"], "the committed config stays off; `autoprep on` is a local choice")
         self.assertNotIn("Bash", config["allowed_tools"])
         self.assertTrue(all(t.startswith("Bash(") for t in config["allowed_tools"] if "Bash" in t))
