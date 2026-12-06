@@ -1,0 +1,23 @@
+# Filling application forms in Chrome (scout/autofill.py, run on the Mac that holds me/ and applications/).
+# Each form is one headless Claude Code run of /autofill driving Claude in Chrome. It fills the form from the
+# kit, leaves the tab open, and stops before Submit. Chrome must be open with the Claude extension signed in, and Claude Code on the Mac
+# must be signed in the normal way (`claude auth login`); the long-lived token kits use has no browser tools.
+
+# While false, forms are only filled by hand: `python -m scout.autofill run --key <key>`.
+# When true, every scheduled autoprep run ends by filling the forms of kits that are Prepped and not yet tried.
+enabled: false
+
+max_per_run: 2          # forms per run; each one is an open tab waiting for a Submit
+max_per_day: 6
+newest_days: 14         # only kits Prepped in the last this-many days; older postings have usually closed
+retry_after_days: 3     # a form that failed is tried again after this long; one that needs a login is not
+minutes_per_form: 15
+
+# Tools the run may use: read the kit, write its report, and drive the browser. No shell.
+allowed_tools:
+  - Read
+  - Glob
+  - Grep
+  - Write
+  - ToolSearch              # the browser tools load on request
+  - mcp__claude-in-chrome

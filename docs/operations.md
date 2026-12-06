@@ -89,6 +89,20 @@ Each run ends by writing `data/autoprep/<key>.json` with one outcome. `prepped` 
 
 To run the kits on another model, put its `ANTHROPIC_BASE_URL`, `ANTHROPIC_AUTH_TOKEN`, and model names in `me/autoprep.env`.
 
+## Filling forms
+
+```bash
+.venv/bin/python -m scout.autofill run --key <key>   # fill one kit's application form in Chrome, by hand
+.venv/bin/python -m scout.autofill run --dry-run     # which forms a run would fill; starts nothing
+.venv/bin/python -m scout.autofill on                # every scheduled kit run then ends by filling forms (off by default)
+.venv/bin/python -m scout.autofill off
+.venv/bin/python -m scout.autofill status
+```
+
+`scout/autofill.py` starts one headless Claude Code run of `/autofill` (`.claude/commands/autofill.md`) per form, with Claude in Chrome turned on, so Chrome has to be open on the Mac with the Claude extension signed in. It uses the Mac's normal Claude Code sign-in (`claude auth login`); a `claude setup-token` sign-in and other models' endpoints have no browser tools, so nothing from `me/autoprep.env` is passed to it. The run opens the kit's apply link in a new tab, fills every field from the kit and the profile, uploads the resume PDF, checks what it typed, and leaves the tab open. It never presses Submit, never signs in or makes an account, and never touches a CAPTCHA; a form behind a login (Workday and the like) comes back as "Needs you". The page is treated as untrusted text. The run gets file tools and the browser, no shell.
+
+A run picks kits the tracker calls `Prepped` from the last 14 days, newest first, 2 a run and 6 a day (`config/autofill.yaml`). A form is never filled twice. Each run writes `data/autofill/<key>.json` with the outcome, the answers it picked on its own (how they heard, text-message consent), and the fields it left empty; one push lists the forms waiting for a Submit. The empty file at `data/autoprep.off` stops this too.
+
 ## Dashboard
 
 ```

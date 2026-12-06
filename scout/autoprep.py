@@ -282,6 +282,15 @@ def run(args) -> int:
     return 0
 
 
+def run_then_fill(args) -> int:
+    """A scheduled run builds kits, then fills the forms of kits that are ready (config/autofill.yaml)."""
+    code = run(args)
+    if not args.key and not args.dry_run:
+        from scout import autofill   # imported here: autofill imports this module
+        autofill.run(argparse.Namespace(key="", dry_run=False))
+    return code
+
+
 def switch(on: bool) -> int:
     text = CONFIG_PATH.read_text(encoding="utf-8")
     CONFIG_PATH.write_text(re.sub(r"(?m)^enabled:.*$", f"enabled: {'true' if on else 'false'}", text, count=1), encoding="utf-8")
@@ -355,7 +364,7 @@ def main() -> int:
         sub.add_parser(name)
     args = ap.parse_args()
     if args.cmd == "run":
-        return run(args)
+        return run_then_fill(args)
     if args.cmd == "status":
         return status()
     if args.cmd in ("schedule", "unschedule"):
