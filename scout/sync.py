@@ -66,14 +66,14 @@ def _load(path: Path, fallback):
         return fallback
 
 
-def _call(url: str, secret: str, method: str = "GET", body: dict | None = None) -> dict:
+def _call(url: str, secret: str, method: str = "GET", body: dict | None = None, timeout: int = 30) -> dict:
     data = json.dumps(body).encode("utf-8") if body is not None else None
     # Cloudflare answers 403 to Python's default "Python-urllib" User-Agent before the Worker ever sees
     # the request, so the sync identifies itself by name.
     request = urllib.request.Request(url, data=data, method=method,
                                      headers={"x-scout-secret": secret, "Content-Type": "application/json",
                                               "User-Agent": "scout-sync/0.1 (GitHub Actions cron)"})
-    with urllib.request.urlopen(request, timeout=30) as response:
+    with urllib.request.urlopen(request, timeout=timeout) as response:
         return json.load(response)
 
 
@@ -225,7 +225,7 @@ def main() -> int:
                 print(f"uploaded {result.get('pandas', 0)} panda images from {folder}")
         elif args.command == "push" and args.kits:
             packed = kits.pack_all()
-            result = _call(f"{url}/api/ingest-kits", secret, "POST", {"kits": packed})
+            result = _call(f"{url}/api/ingest-kits", secret, "POST", {"kits": packed}, timeout=180)   # ~6 MB of PDFs; 30 s is too tight on a slow uplink
             print(f"pushed {result.get('kits', 0)} prep kits to the Review page")
         elif args.command == "push" and args.tracker_only:
             result = _call(f"{url}/api/ingest-tracker", secret, "POST", {"tracker": _load(DATA / "tracker.json", {})})
