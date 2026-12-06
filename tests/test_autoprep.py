@@ -32,6 +32,13 @@ class Pick(unittest.TestCase):
         got = pick([m("a_x", 90), m("low_x", 35, tier=3)], queue=[{"key": "low_x", "at": "2026-12-05T10:00:00Z"}])
         self.assertEqual(got, ["low_x", "a_x"])
 
+    def test_old_taps_stop_jumping_the_line(self):
+        old = [{"key": "low_x", "at": "2026-11-21T01:32:00.000Z"}]
+        new = [{"key": "low_x", "at": "2026-12-01T01:32:00.000Z"}]
+        self.assertEqual(pick([m("low_x", 50, tier=3)], queue=old), [])
+        self.assertEqual(pick([m("low_x", 50, tier=3)], queue=new), ["low_x"])
+        self.assertEqual(pick([m("low_x", 50, tier=3)], queue=old, queue_max_age_days=30), ["low_x"])
+
     def test_tracked_passed_and_ruled_out_are_left_alone(self):
         ms = [m("a_x"), m("b_x"), m("c_x", eligibility="ineligible"), m("d_x", eligibility="closed"), m("e_x", 62)]
         self.assertEqual(pick(ms, tracked={"a_x": {"state": "Applied"}}, passed={"b_x": "2026-12-01"}), ["e_x"])

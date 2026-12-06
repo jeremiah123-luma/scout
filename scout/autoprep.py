@@ -75,7 +75,7 @@ def _day(stamp: str) -> str:
 
 def pick(matches: list[dict], tracked: dict, passed: dict, queue: list[dict], state: dict,
          config: dict, weights: dict, today: str) -> list[dict]:
-    """The postings this run should build, best first. Queued ones lead; then Scout's own picks.
+    """The postings this run should build, best first. Recently queued ones lead; then Scout's own picks.
 
     Left out: anything with a tracker state or a Pass, anything its own page rules out, anything already
     built or ruled out by an earlier run, a failure newer than retry_after_days, and a company past its
@@ -106,8 +106,11 @@ def pick(matches: list[dict], tracked: dict, passed: dict, queue: list[dict], st
         return True
 
     by_key = {m["key"]: m for m in matches if m.get("key")}
+    # A "Prep this" tap goes stale: past queue_max_age_days it no longer jumps the line (the posting can
+    # still be picked on its own score).
+    tapped_from = (date.fromisoformat(today) - timedelta(days=int(config.get("queue_max_age_days", 7)))).isoformat()
     queued = [by_key[q["key"]] for q in sorted(queue, key=lambda q: q.get("at", ""), reverse=True)
-              if q.get("key") in by_key]
+              if q.get("key") in by_key and _day(q.get("at")) >= tapped_from]
     own = []
     if config.get("pick_own", True):
         floor = int(config.get("min_score", 60))

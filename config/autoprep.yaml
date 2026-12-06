@@ -8,6 +8,8 @@ enabled: false
 # Postings tapped "Prep this" on the phone always go first. After those, Scout picks for itself:
 # the same postings that push instantly (Tier 1 or 2 at instant_min_score, any freshman program or fellowship),
 # best score first.
+# A tap older than this many days no longer goes first; the posting is then picked only if it earns it.
+queue_max_age_days: 7
 pick_own: true
 min_score: 60
 
