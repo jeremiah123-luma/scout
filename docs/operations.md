@@ -71,6 +71,24 @@ export NTFY_TOPIC=...                                  # the private topic; also
 
 PDFs need `brew install pango poppler` and `pip install -r requirements-resume.txt`.
 
+## Unattended kits
+
+```bash
+.venv/bin/python -m scout.autoprep run --dry-run     # what a run would build; starts nothing
+.venv/bin/python -m scout.autoprep run --key <key>   # one posting, by hand
+.venv/bin/python -m scout.autoprep on                # let scheduled runs build kits (off by default)
+.venv/bin/python -m scout.autoprep off
+.venv/bin/python -m scout.autoprep status            # the switch, today's count, the last ten outcomes
+.venv/bin/python -m scout.autoprep schedule          # macOS starts a run at the hours in config/autoprep.yaml
+.venv/bin/python -m scout.autoprep unschedule
+```
+
+`scout/autoprep.py` runs on the Mac that holds `me/`. A run pulls the phone's queue and tracker, picks postings, and starts one headless Claude Code run of `/autoprep` (`.claude/commands/autoprep.md`: `/prep` with every question replaced by a rule) per posting. Postings tapped "Prep this" go first; after those, the ones that would push instantly, best score first. It skips anything with a tracker state or a Pass, anything its page rules out, and anything an earlier run finished. `config/autoprep.yaml` holds the caps (2 a run, 4 a day, 2 per company a week), the 40-minute limit per kit, and the tools the run may use: file tools, WebFetch, Scout's own Python, and `pdftoppm`. No general shell.
+
+Each run ends by writing `data/autoprep/<key>.json` with one outcome. `prepped` counts only if the tracker says `Prepped`; `ineligible` and `closed` are recorded as Passed with the quoted rule; `unreadable` and `failed` are tried again after a week. A fact the run could not find goes under "Open questions" in the kit's `notes.md`; it is never invented. One push per run lists what is ready, by company and title. Logs are in `data/autoprep/logs/`. An empty file at `data/autoprep.off` stops everything, whatever the config says. `schedule` writes a launchd job (`~/Library/LaunchAgents/com.scout.autoprep.plist`) that starts `run` six times a day, 8:30 AM to 11:30 PM; a time missed while the Mac slept runs once when it wakes, and a scheduled run does nothing while the switch is off. The runs use the Claude Code sign-in on the Mac. If that lapses, kits come back as "Needs you (failed)" in the push: run `claude setup-token` and put the token it prints in `me/autoprep.env` as `CLAUDE_CODE_OAUTH_TOKEN=...`.
+
+To run the kits on another model, put its `ANTHROPIC_BASE_URL`, `ANTHROPIC_AUTH_TOKEN`, and model names in `me/autoprep.env`.
+
 ## Dashboard
 
 ```

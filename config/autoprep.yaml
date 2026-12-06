@@ -1,0 +1,38 @@
+# Unattended prep kits (scout/autoprep.py, run on the Mac that holds me/).
+# Each kit is one headless Claude Code run of /autoprep, so these numbers decide how much of the
+# Claude plan (or a model API bill) Scout may use without being asked.
+
+# Nothing runs while this is false. `python -m scout.autoprep off` flips it; so does an empty file at data/autoprep.off.
+enabled: false
+
+# Postings tapped "Prep this" on the phone always go first. After those, Scout picks for itself:
+# the same postings that push instantly (Tier 1 or 2 at instant_min_score, any freshman program or fellowship),
+# best score first.
+pick_own: true
+min_score: 60
+
+max_per_run: 2          # kits per run
+max_per_day: 4          # kits per calendar day, across runs
+max_per_company: 2      # kits per company per 7 days; big companies post the same title for every team
+retry_after_days: 7     # a posting that failed or could not be read is tried again after this long
+
+# When `python -m scout.autoprep schedule` has macOS start a run: 8:30 AM, 11:30 AM, 2:30 PM, 5:30 PM,
+# 8:30 PM, 11:30 PM. Hours are 0 to 23. A time missed while the Mac slept runs once when it wakes.
+# Nothing near the 6:45 AM Morning Brief. Run `schedule` again after changing these.
+run_hours: [8, 11, 14, 17, 20, 23]
+run_minute: 30
+
+minutes_per_kit: 40     # a run still going after this is stopped and logged as failed
+
+# Tools the headless run may use. No general shell: only Scout's own Python and the PDF-to-image check.
+allowed_tools:
+  - Read
+  - Write
+  - Edit
+  - Glob
+  - Grep
+  - Agent
+  - Skill
+  - WebFetch
+  - "Bash(.venv/bin/python:*)"
+  - "Bash(pdftoppm:*)"
