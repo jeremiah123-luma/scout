@@ -88,7 +88,7 @@ class Push(unittest.TestCase):
         calls = []
         with mock.patch.object(sync, "settings", return_value=("https://dash.example", "s")), \
              mock.patch.object(kits, "pack_all", return_value=[{"slug": "a"}]), \
-             mock.patch.object(sync, "_call", side_effect=lambda url, secret, method="GET", body=None: calls.append((url, body)) or {"kits": 1}), \
+             mock.patch.object(sync, "_call", side_effect=lambda url, secret, method="GET", body=None, timeout=30: calls.append((url, body)) or {"kits": 1}), \
              mock.patch("sys.argv", ["scout.sync", "push", "--kits"]):
             self.assertEqual(sync.main(), 0)
         self.assertEqual(calls, [("https://dash.example/api/ingest-kits", {"kits": [{"slug": "a"}]})])
