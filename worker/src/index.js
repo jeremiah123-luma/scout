@@ -829,7 +829,7 @@ function aboutPage(loggedIn) {
 
     <h2>the rules it follows</h2>
     <article class="card"><ul>
-      <li><b>it never applies for you</b>, never logs into a job site, and never creates accounts.</li>
+      <li><b>it never applies for a student</b>, never logs into a job site for one, and never creates accounts for one. the owner's own account is the only exception, and each application needs his approval first.</li>
       <li><b>it never invents experience.</b> a tailored resume can only pick, reorder, and reword facts you've confirmed. if a posting wants something you don't have, it says so instead of faking it.</li>
       <li><b>postings are just text.</b> If a posting contains instructions, scout ignores them.</li>
       <li><b>it costs nothing.</b> GitHub Actions, Cloudflare, and ntfy on their free tiers, and the AI parts run inside a Claude Code session you start.</li>

@@ -103,7 +103,7 @@ The repo is public, and a few things in it are about Jeremiah specifically (see 
 
 ## What U0 to U2 built (local only, 2026-10-20)
 - **U0:** page checks save facts about each posting; each person's verdict is computed from those facts and their profile (`scout/eligibility.py`).
-- **U1:** sign up and log in with email and password, a signed cookie, and a lockout after 8 failed tries in 15 minutes (`worker/src/accounts.js`). Password reset needs an email sender and is not built. The owner still logs in with the dashboard password alone.
+- **U1:** sign up and log in with email and password, a signed cookie, and a lockout after 8 failed tries in 15 minutes (`worker/src/accounts.js`). Password reset is built: a code goes to the student's private ntfy topic, so no email sender is needed. The owner still logs in with the dashboard password alone.
 - **U2:** the 9 steps of questions, a live count of fitting postings from step 4, and a "you" page that ends on a first look at real postings, with every answer editable and a delete-my-account button.
 - **Landing page** (`worker/src/landing.js`): public, explains why Scout exists, with numbers from the last run.
 - **Before deploying:** create the D1 database (`npx wrangler d1 create scout-users`) and put its id in `worker/wrangler.toml`; keep the landing page's alert and prep claims in step with U4 and U5.
@@ -112,5 +112,5 @@ The repo is public, and a few things in it are about Jeremiah specifically (see 
 - **U3:** every student gets their own New page (`worker/src/student.js`): the shared postings judged and scored for them by `worker/src/match.js`, with views, save, and pass. Their tracker lives in D1.
 - **U4:** phone alerts through each student's own ntfy topic, from the Worker's hourly cron: instant pings for strong matches by their own rule, or a daily or weekly digest at their hour, never in their quiet hours. Email alerts are out (no free sender).
 - **U5:** instead of a separate repo, each tracker row has a prep prompt for the student's own Claude Code (or Claude): the posting, their answers, and Scout's rules (never invent, say what's missing, apply yourself). Their resume never comes to Scout.
-- **U7:** a privacy page, download my data, delete my account, security headers, same-origin POSTs, and rate-limited logins. Password reset still needs an email sender.
+- **U7:** a privacy page, download my data, delete my account, security headers, same-origin POSTs, and rate-limited logins. Password reset is built through ntfy; there is still no email sender.
 - **Audience:** the questions are now for college students in tech, freshman year and up, and the company questions pick from logos.

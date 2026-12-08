@@ -583,7 +583,7 @@ export function privacyPage(ui, signedIn) {
       <h3>what it never keeps</h3>
       <ul>
         <li>your resume file. prep happens in your own Claude Code (or Claude), on your own computer; only a kit you choose to send comes here.</li>
-        <li>passwords to job sites. scout never logs in anywhere, never applies, and never makes anything up about you.</li>
+        <li>passwords to job sites. scout never logs in anywhere for a student, never applies for one, and never makes anything up about you.</li>
       </ul>
       <h3>where it lives</h3>
       <p>in a Cloudflare database, behind your login. GPA, if you give it, is never shown back to anyone. one cookie keeps you logged in; there are no ads and no tracking.</p>

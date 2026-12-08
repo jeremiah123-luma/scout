@@ -10,7 +10,7 @@ An internship radar for college students in tech, freshman year and up. Sign up 
   <img src="docs/screens/companies-phone.png" width="30%" alt="Sign-up question: pick dream companies from real logos">
 </p>
 
-**You always click Submit yourself.** Scout never applies for you, never logs into a job site, and never makes anything up about you. It finds, ranks, alerts, and helps you prep.
+**You always click Submit yourself.** Scout never applies for you, never logs into a job site, and never makes anything up about you. It finds, ranks, alerts, and helps you prep. The one exception is the owner's own account: Jeremiah can let his assistant submit his applications, one approval at a time. That never extends to any other student.
 
 It costs $0 to run: GitHub Actions (free for public repos), Cloudflare Workers, KV, and D1 on the free tier, and [ntfy](https://ntfy.sh) for phone alerts. No AI runs on Scout's side, so there are no API bills.
 

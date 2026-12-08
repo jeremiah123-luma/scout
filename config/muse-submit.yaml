@@ -1,0 +1,17 @@
+# Work queue and outcome record for Jarvis's submit step (owner-only; Jeremiah's own applications).
+# Scout's Claude Code commands never read this to submit anything: /autofill still fills and stops before Submit.
+# Jarvis alone writes outcomes here, so nothing about submitting touches .claude/commands/autofill.md.
+
+enabled: false              # Jarvis flips this; nothing is queued while false
+owner_only: true            # never for other Scout students
+approval: per_application   # each application needs Jeremiah's approval on the dashboard before it goes
+systems: [Greenhouse]       # Greenhouse first; add others only by a new decisions.md row
+
+# One entry per application Jarvis handled, newest last:
+#   - key: <tracker key>
+#     system: Greenhouse
+#     approved_at: <ISO time Jeremiah approved>
+#     outcome: submitted | blocked_captcha | closed | failed
+#     at: <ISO time>
+#     note: <one line>
+outcomes: []

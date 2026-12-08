@@ -71,7 +71,7 @@ export function landingBody(ui, signedIn, data) {
 
   <section class="promise card">
     ${ui.panda("thumbs", "promise-panda")}
-    <div><h2>you always click submit.</h2><p>scout never applies for you, never logs into job sites, and never makes anything up about you.</p></div>
+    <div><h2>you always click submit.</h2><p>scout never applies for you, never logs into job sites, and never makes anything up about you. the only exception is the owner's own account, one approval at a time; it never applies to students.</p></div>
   </section>
 
   <section class="end">
