@@ -11,7 +11,7 @@ tier1:
   apple: [apple]
   meta: [meta, "meta platforms", facebook, instagram, whatsapp, "reality labs"]
   amazon: [amazon, aws, "amazon web services", "amazon robotics", "amazon lab126", audible, twitch, "amazon leo", "amazon kuiper"]
-  microsoft: [microsoft, github, linkedin]
+  microsoft: [microsoft, github, linkedin, xbox, "xbox game studios", activision, "activision blizzard", blizzard, bethesda, zenimax, "zenimax media", "mojang studios", mojang]
   netflix: [netflix]
   nvidia: [nvidia]
 
@@ -31,6 +31,18 @@ tier2:
   ibm: [ibm]
   oracle: [oracle]
   anthropic: [anthropic]
+  stripe: [stripe]
+  # Game companies (added 2026-12-10). Xbox, Activision, Blizzard, and Bethesda sit under Microsoft in tier1.
+  sony: [sony, "sony interactive entertainment", playstation, "naughty dog", bungie, "insomniac games", "sony pictures"]
+  nintendo: [nintendo, "nintendo of america", "nintendo technology development"]
+  riot: ["riot games", riot]
+  epic: ["epic games"]
+  roblox: [roblox]
+  ea: ["electronic arts", ea]
+  valve: [valve]
+  take2: ["take-two", "take-two interactive", "rockstar games", rockstar, "2k games", "2k"]
+  ubisoft: [ubisoft]
+  unity: ["unity technologies", unity]
 
 # Company job boards read directly (scout/boards.py), for internships the public lists never carry:
 # the lists are built around software engineering, so design roles like Figma's Product Design Intern
@@ -40,7 +52,8 @@ tier2:
 # Checked 2026-10-16; the other Tier 1 and 2 companies use Workday or their own sites, which the lists cover.
 boards:
   # DoorDash (added 2026-10-26): its Product Design intern never reached the lists, which carry only its SWE roles.
-  greenhouse: {figma: Figma, pinterest: Pinterest, airbnb: Airbnb, duolingo: Duolingo, anthropic: Anthropic, doordashusa: DoorDash}
+  greenhouse: {figma: Figma, pinterest: Pinterest, airbnb: Airbnb, duolingo: Duolingo, anthropic: Anthropic, doordashusa: DoorDash,
+             stripe: Stripe, riotgames: "Riot Games", epicgames: "Epic Games", roblox: Roblox, nintendo: Nintendo, naughtydog: "Naughty Dog", bungie: Bungie}
   # Verified from each company's official site, 2026-10-23. Read every run, even when
   # no internships are open yet; future intern/co-op/fellowship postings enter the usual filters.
   ashby:
