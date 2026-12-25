@@ -53,7 +53,11 @@ tier2:
 boards:
   # DoorDash (added 2026-10-26): its Product Design intern never reached the lists, which carry only its SWE roles.
   greenhouse: {figma: Figma, pinterest: Pinterest, airbnb: Airbnb, duolingo: Duolingo, anthropic: Anthropic, doordashusa: DoorDash,
-             stripe: Stripe, riotgames: "Riot Games", epicgames: "Epic Games", roblox: Roblox, nintendo: Nintendo, naughtydog: "Naughty Dog", bungie: Bungie}
+             stripe: Stripe, riotgames: "Riot Games", epicgames: "Epic Games", roblox: Roblox, nintendo: Nintendo, naughtydog: "Naughty Dog", bungie: Bungie,
+             # Added 2026-12-24. ussummerinternships is Sony Interactive Entertainment's US summer internship board:
+             # its postings name SIE and Insomniac (Engine Programming Intern, read 2026-11-28). insomniac was already
+             # in the discovered batch with no failures.
+             ussummerinternships: PlayStation, insomniac: "Insomniac Games"}
   # Verified from each company's official site, 2026-10-23. Read every run, even when
   # no internships are open yet; future intern/co-op/fellowship postings enter the usual filters.
   ashby:
@@ -107,9 +111,13 @@ roles:
   # ("Privacy and Civil Liberties Software Engineer", "Software Engineer, Trading Systems").
   software_overrides: [software, "full stack", "full-stack", frontend, "front end", backend, "back end"]
   design: [ux, ui, "user experience", "product design", "design engineer", "creative technolog", "visual design",
-           "interaction design", "ux/ui", "ui/ux"]
+           "interaction design", "ux/ui", "ui/ux",
+           # Game studios (2026-12-24): titles like Riot's "Technical Game Design Intern" and "Rendering Technical
+           # Art Intern" matched no group and were dropped as "not a target role".
+           "game design", "level design", "technical art", "ui artist"]
   pm: ["product manag", "product management", apm, "associate product", "product intern", "program manag",
-       "technical program", "product analyst", "product owner", "product operations", "product strategy"]
+       "technical program", "product analyst", "product owner", "product operations", "product strategy",
+       "game producer", "game production", "associate producer"]
   it: [it, "information technology", "help desk", "service desk", "it support", "technical support",
        "desktop support", "support engineer", "solutions engineer", "systems administrator", sysadmin,
        infrastructure, network, cybersecurity, "security engineer", "systems engineer", "systems intern",
@@ -119,7 +127,8 @@ roles:
         "back end", backend, "back-end", mobile, ios, android, web, programmer, programming, "application engineer",
         "applications engineer", "platform engineer", engineer, engineering, "ai engineer", "ml engineer",
         "machine learning engineer", "ai applications", "applied ai", "developer technology",
-        "application development", "software development", "computer science", "technical staff", python]
+        "application development", "software development", "computer science", "technical staff", python,
+        gameplay, "game programm", "game developer", "game development"]
 
 # Where you want to be, best first. Priority locations and US remote get the full location points,
 # anywhere else in the US gets some, outside the US gets none. Nothing is hidden for location.
@@ -134,7 +143,7 @@ locations:
 
 # Words you care about. Each hit in the title adds a few points (see scoring.yaml).
 keywords: [ai, "ai applications", ios, accessibility, "developer tools", "developer experience", cloud,
-           "product", design, automation, "creative"]
+           "product", design, automation, "creative", game, games, gameplay, unreal, unity]
 
 # Degree values that mean "graduate students only". A listing whose degrees are ONLY these is dropped.
 graduate_only_degrees: ["Master's", "PhD", "MBA"]
